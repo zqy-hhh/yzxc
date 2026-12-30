@@ -1,1 +1,66 @@
-IyDovajnorPkupEgwrcg6L2o6YGT5Lqk6YCa56Kz5o6S5pS+566h55CG5bmz5Y+wCgrovajpgZPkuqTpgJrlhajnlJ/lkb3lkajmnJ/norPmjpLmlL7moLjnrpfjgIHlh4/mjpLmg4Xmma/mqKHmi5/kuI7liJfovabov5DooYzkvJjljJblubPlj7DvvIzln7rkuo4gUmVhY3QgMTkgKyBWaXRlICsgRUNoYXJ0cyDmnoTlu7rvvIzpnaLlkJHlt6XnqIvnuqcgTENBIOaguOeul+S4juWMuuWfn+e6p+WOhuWPsuWIhuaekOS4pOexu+WPo+W+hOOAggoKIyMg5Yqf6IO95qaC6KeICgp8IOe8luWPtyB8IOmhtemdoiB8IOS4u+imgeWGheWuuSB8CnwgLS0tIHwgLS0tIHwgLS0tIHwKfCAwMSB8IOaVsOaNrumpvumptuiIsSB8IOWunuaXtuaguOeul+amguiniOOAgeaOkuaUvui2i+WKv+OAgeeUn+WRveWRqOacn+aehOaIkOOAgeWHj+eis+aKgOacr+aOkuihjOOAgeaguOeul+W3peS9nOa1gSB8CnwgMDIgfCDlj4LmlbDkuI7mlbDmja7nrqHnkIYgfCDlt6XnqIvmuIXljZUgRXhjZWwg5a+85YWl44CB5a2X5q615pig5bCE44CB5pWw5o2u6LSo6YeP5qC45p+l44CB6aG555uu5Z+656GA5Y+C5pWw44CB5Zug5a2Q5bqTIHwKfCAwMyB8IOW7uuiuvumYtuauteaguOeulyB8IOWIhumDqOW3peeoi+agkeetm+mAieOAgeW3peeoi+mHj+KAlOeis+aOkuaUvuWghuWPoOWbvuOAgeaYjue7huihqOS4juWvvOWHuiB8CnwgMDQgfCDov5DokKXpmLbmrrXmoLjnrpcgfCDliJfmrKHjgIHljZXogJfjgIHlubTpmZDjgIHnlLXnvZHlm6DlrZDmu5HmnYbogZTliqjvvIzljLrpl7TnibXlvJXkuI7ovabnq5nns7vnu5/mtYvnrpcgfAp8IDA1IHwg55Sf5ZG95ZGo5pyf5rGH5oC7IHwg5bu66K6+ICsgNTAg5bm06L+Q6JCl57uT5p6E44CB57Sv6K6h5o6S5pS+6Lev5b6E44CB5Y2V5L2N56Kz5by65bqmIHwKfCAwNiB8IOWHj+aOkuaDheaZr+aooeaLnyB8IOaKgOacr+W6k+WLvumAieOAgeiKguiDveeOh+iwg+aVtOOAgemihOiuvuaWueahiOOAgeWHj+eis+i0oeeMruS4juaKlei1hOWbnuaUtuacnyB8CnwgMDcgfCDliJfovabov5DooYzkvY7norPkvJjljJYgfCDnm67moIfmnYPph43jgIHluJXntK/miZjliY3msr/jgIHmnYPph43mlY/mhJ/mgKfjgIFHQSDmsYLop6Pov5vluqbjgIHmjqjojZDov5DooYzlm74gfAp8IDA4IHwg5oql6KGo5LiO5aSa5pa55qGI5a+55q+UIHwg5LiJ5pa55qGI5bm25o6S5a+55q+U44CB5oql5ZGK56ug6IqC6YWN572u44CB5omT5Y2wL1BERuOAgUV4Y2VsIOeUs+aKpemZhOihqCB8CnwgMDkgfCDljLrln5/ljoblj7Lnu7zlkIjliIbmnpAgfCDotovlir/jgIFFS0PjgIFUYXBpbyDohLHpkqnjgIHnu5PmnoTljaDmr5TjgIHpm7fovr7nlLvlg4/jgIHnq5nngrnmjpLlkI3jgIFMTURJIHwKCiMjIOaKgOacr+agiAoKLSBSZWFjdCAxOSArIFZpdGUgOAotIEVDaGFydHMgNu+8iOaKmOe6v+WbvuOAgeafseeKtuWbvuOAgemlvOWbvuOAgembt+i+vuWbvuOAgeaVo+eCueWbvu+8iQotIGx1Y2lkZS1yZWFjdCDlm77moIcKLSB4bHN477yIU2hlZXRKU++8ieeUqOS6jiBFeGNlbCDlr7zlhaXkuI7lr7zlh7oKCiMjIOW/q+mAn+W8gOWniwoK546v5aKD6KaB5rGC77yaTm9kZS5qcyAyMCDmiJbmm7Tpq5jniYjmnKzjgIIKCmBgYGJhc2gKbnBtIGluc3RhbGwKbnBtIHJ1biBkZXYgICAgICAjIOacrOWcsOmihOiniCBodHRwOi8vbG9jYWxob3N0OjUxNzMKbnBtIHJ1biBidWlsZCAgICAjIOeUn+S6p+aehOW7uu+8jOi+k+WHuuWIsCBkaXN0LwpucG0gcnVuIGxpbnQgICAgICMg5Luj56CB6KeE6IyD5qOA5p+lCmBgYAoKV2luZG93cyDkuIvkuZ/lj6/ku6Xnm7TmjqXlj4zlh7sgYOWQr+WKqOW5s+WPsC5iYXRg77yM6ISa5pys5Lya6Ieq5Yqo5a6J6KOF5L6d6LWW44CB5ZCv5Yqo5pyN5Yqh5bm25omT5byA5rWP6KeI5Zmo44CCCgojIyDpobnnm67nu5PmnoQKCmBgYApyYWlsLWNhcmJvbi1wbGF0Zm9ybS8K4pSc4pSAIHB1YmxpYy8gICAgICAgICAgICAgICAgICDpnZnmgIHotYTmupAK4pSc4pSAIHNyYy8K4pSCICDilJzilIAgYXNzZXRzLyAgICAgICAgICAgICAgIOacrOWcsOaJk+WMheeahOmrmOmTgeWunuaZr+iDjOaZr+WbvgrilIIgIOKUnOKUgCBjb21wb25lbnRzLyAgICAgICAgICAgQ2hhcnQuanN477yIRUNoYXJ0cyDlsIHoo4XvvInjgIFVSS5qc3jvvIjpgJrnlKjnu4Tku7bvvIkK4pSCICDilJzilIAgcGFnZXMvICAgICAgICAgICAgICAgIDkg5Liq5Lia5Yqh6aG16Z2iCuKUgiAg4pSc4pSAIEFwcC5qc3ggICAgICAgICAgICAgICDluIPlsYDjgIHkvqfovrnmoI/jgIHot6/nlLHjgIHlhajlsYDmkJzntKLkuI7pgJrnn6UK4pSCICDilJzilIAgQXBwLmNzcyAgICAgICAgICAgICAgIOWFqOermeagt+W8j+S4juWTjeW6lOW8j+aWreeCuQrilIIgIOKUnOKUgCBkYXRhLmpzICAgICAgICAgICAgICAg5qC4566X5qGI5L6L44CB5Zug5a2Q44CB5oqA5pyv5bqT5LiO5oOF5pmv5bi46YePCuKUgiAg4pSU4pSAIG1haW4uanN4ICAgICAgICAgICAgICDlupTnlKjlhaXlj6MK4pSc4pSAIGluZGV4Lmh0bWwK4pSc4pSAIHZpdGUuY29uZmlnLmpzCuKUnOKUgCDlkK/liqjlubPlj7AuYmF0ICAgICAgICAgICAgIFdpbmRvd3Mg5LiA6ZSu5ZCv5Yqo6ISa5pysCuKUlOKUgCDpooTop4hfKi5qcGcgICAgICAgICAgICAgICDpobXpnaLmlYjmnpzpooTop4jlm74KYGBgCgojIyDmlbDmja7lj6PlvoTor7TmmI4KCi0gKirlt6XnqIvnuqcgTENBKirvvJrlu7rorr7pmLbmrrXkuI4gNTAg5bm06L+Q6JCl6Zi25q615qC4566X77yM5pWw5o2u5Y+W6Ieq5YyX5pa55p+Q5Zyw6ZOBIFgg5Y+357q/6L2m56uZ5qGI5L6L77yM6L+Q6JCl5bm06ZmQ44CB5YiX5qyh44CB5Y2V6ICX5LiO55S1572R5Zug5a2Q5Y+v5Zyo57q/6LCD5pW044CCCi0gKirljLrln5/nuqfljoblj7LliIbmnpAqKu+8muWfjuW4gi/nur/nvZHlsLrluqbnmoTpgJDlubTotovlir/kuI7ohLHpkqnor4rmlq3vvIzkuI7lt6XnqIvnuqfnu5PmnpzliIblvIDlkYjnjrDvvIzkuI3lj6/nm7TmjqXnm7jliqDjgIIKLSBHRFAg5oyH5pWw44CB6YOo5YiG5Z+O5biC55S75YOP44CB56uZ54K55o6S5ZCN44CBTE1ESSDliIbop6Plj4rnu4/mtY7lj4LmlbDkuLrnlYzpnaLmvJTnpLrmlbDmja7vvIzmraPlvI/lj4LotZvmiJbnoJTnqbblupTmm7/mjaLkuLrnu5/orqHlubTpibTkuI7ov5DokKXpnaLmnb/lrp7mtYvmlbDmja7jgIIKCiMjIOiuuOWPrwoK5pys6aG555uu5LuF55So5LqO5a2m5Lmg44CB56ue6LWb5LiO56eR56CU5ryU56S644CCCg==
+# 轨碳云 · 轨道交通碳排放管理平台
+
+轨道交通全生命周期碳排放核算、减排情景模拟与列车运行优化平台，基于 React 19 + Vite + ECharts 构建，面向工程级 LCA 核算与区域级历史分析两类口径。
+
+## 功能概览
+
+| 编号 | 页面 | 主要内容 |
+| --- | --- | --- |
+| 01 | 数据驾驶舱 | 实时核算概览、排放趋势、生命周期构成、减碳技术排行、核算工作流 |
+| 02 | 参数与数据管理 | 工程清单 Excel 导入、字段映射、数据质量核查、项目基础参数、因子库 |
+| 03 | 建设阶段核算 | 分部工程树筛选、工程量—碳排放堆叠图、明细表与导出 |
+| 04 | 运营阶段核算 | 列次、单耗、年限、电网因子滑杆联动，区间牵引与车站系统测算 |
+| 05 | 生命周期汇总 | 建设 + 50 年运营结构、累计排放路径、单位碳强度 |
+| 06 | 减排情景模拟 | 技术库勾选、节能率调整、预设方案、减碳贡献与投资回收期 |
+| 07 | 列车运行低碳优化 | 目标权重、帕累托前沿、权重敏感性、GA 求解进度、推荐运行图 |
+| 08 | 报表与多方案对比 | 三方案并排对比、报告章节配置、打印/PDF、Excel 申报附表 |
+| 09 | 区域历史综合分析 | 趋势、EKC、Tapio 脱钩、结构占比、雷达画像、站点排名、LMDI |
+
+## 技术栈
+
+- React 19 + Vite 8
+- ECharts 6（折线图、柱状图、饼图、雷达图、散点图）
+- lucide-react 图标
+- xlsx（SheetJS）用于 Excel 导入与导出
+
+## 快速开始
+
+环境要求：Node.js 20 或更高版本。
+
+```bash
+npm install
+npm run dev      # 本地预览 http://localhost:5173
+npm run build    # 生产构建，输出到 dist/
+npm run lint     # 代码规范检查
+```
+
+Windows 下也可以直接双击 `启动平台.bat`，脚本会自动安装依赖、启动服务并打开浏览器。
+
+## 项目结构
+
+```
+rail-carbon-platform/
+├─ public/                  静态资源
+├─ src/
+│  ├─ assets/               本地打包的高铁实景背景图
+│  ├─ components/           Chart.jsx（ECharts 封装）、UI.jsx（通用组件）
+│  ├─ pages/                9 个业务页面
+│  ├─ App.jsx               布局、侧边栏、路由、全局搜索与通知
+│  ├─ App.css               全站样式与响应式断点
+│  ├─ data.js               核算案例、因子、技术库与情景常量
+│  └─ main.jsx              应用入口
+├─ index.html
+├─ vite.config.js
+├─ 启动平台.bat             Windows 一键启动脚本
+└─ 预览_*.jpg               页面效果预览图
+```
+
+## 数据口径说明
+
+- **工程级 LCA**：建设阶段与 50 年运营阶段核算，数据取自北方某地铁 X 号线车站案例，运营年限、列次、单耗与电网因子可在线调整。
+- **区域级历史分析**：城市/线网尺度的逐年趋势与脱钩诊断，与工程级结果分开呈现，不可直接相加。
+- GDP 指数、部分城市画像、站点排名、LMDI 分解及经济参数为界面演示数据，正式参赛或研究应替换为统计年鉴与运营面板实测数据。
+
+## 许可
+
+本项目仅用于学习、竞赛与科研演示。

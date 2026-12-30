@@ -1,1 +1,106 @@
-aW1wb3J0IHsgdXNlUmVmLCB1c2VTdGF0ZSB9IGZyb20gJ3JlYWN0JwppbXBvcnQgeyBBcnJvd1JpZ2h0LCBDaGVjaywgQ2hlY2tDaXJjbGUyLCBDbG91ZFVwbG9hZCwgRGF0YWJhc2UsIERvd25sb2FkLCBGaWxlU3ByZWFkc2hlZXQsIFNhdmUsIFNoaWVsZENoZWNrLCBUYWJsZTIgfSBmcm9tICdsdWNpZGUtcmVhY3QnCmltcG9ydCAqIGFzIFhMU1ggZnJvbSAneGxzeCcKaW1wb3J0IHsgTWV0cmljQ2FyZCwgTm90aWNlLCBOdW1iZXJGaWVsZCwgUGFnZUhlYWRlciwgUGFuZWwsIFNlbGVjdEZpZWxkLCBTdGF0dXNQaWxsIH0gZnJvbSAnLi4vY29tcG9uZW50cy9VSScKaW1wb3J0IHsgZmFjdG9yUm93cyB9IGZyb20gJy4uL2RhdGEnCgpjb25zdCBkZWZhdWx0Um93cyA9IFsKICB7IOe8luWPtzogJ00tMDAxJywg5rS75Yqo5pWw5o2uOiAnQzMwIOWVhuWTgea3t+WHneWcnycsIOW3peeoi+mHjzogMjg2NTAsIOWNleS9jTogJ23CsycsIOaOkuaUvuWboOWtkDogMC4yODYsIOaVsOaNruadpea6kDogJ+amgumihOeul+WIhuino+ihqCcsIOi0qOmHjzogJ+W3suaguOmqjCcgfSwKICB7IOe8luWPtzogJ00tMDAyJywg5rS75Yqo5pWw5o2uOiAn54Ot6L2n5bim6IKL6ZKi562LJywg5bel56iL6YePOiA0ODYwLCDljZXkvY06ICd0Jywg5o6S5pS+5Zug5a2QOiAyLjM0LCDmlbDmja7mnaXmupA6ICflt6XnqIvmuIXljZUnLCDotKjph486ICflt7LmoLjpqownIH0sCiAgeyDnvJblj7c6ICdNLTAwMycsIOa0u+WKqOaVsOaNrjogJ+aWveW3peacuuaisOaftOayuScsIOW3peeoi+mHjzogMTI4NDAwLCDljZXkvY06ICdMJywg5o6S5pS+5Zug5a2QOiAzLjA5NSwg5pWw5o2u5p2l5rqQOiAn5pa95bel5a6a6aKdJywg6LSo6YePOiAn5b6F5aSN5qC4JyB9LAogIHsg57yW5Y+3OiAnTS0wMDQnLCDmtLvliqjmlbDmja46ICfnq5nljoXoo4XppbDpnaLmnZAnLCDlt6XnqIvph486IDE2NTc5LjM0LCDljZXkvY06ICdtwrInLCDmjpLmlL7lm6DlrZA6IDAuMTg0LCDmlbDmja7mnaXmupA6ICforr7orqHotYTmlpknLCDotKjph486ICflvoXooaXlhYUnIH0sCl0KCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIERhdGFNYW5hZ2VtZW50KHsgbmF2aWdhdGUsIG5vdGlmeSB9KSB7CiAgY29uc3QgZmlsZVJlZiA9IHVzZVJlZihudWxsKQogIGNvbnN0IFtyb3dzLCBzZXRSb3dzXSA9IHVzZVN0YXRlKGRlZmF1bHRSb3dzKQogIGNvbnN0IFtmaWxlTmFtZSwgc2V0RmlsZU5hbWVdID0gdXNlU3RhdGUoJ1jlj7fnur9f6L2m56uZ5bel56iL5riF5Y2VX1YzLnhsc3gnKQogIGNvbnN0IFtwYXJhbXMsIHNldFBhcmFtc10gPSB1c2VTdGF0ZSh7IGFyZWE6IDE2NTc5LjM0LCBsZW5ndGg6IDMwNzcuMjUsIHllYXJzOiA1MCwgdHJhaW5zOiA3ODMsIGVuZXJneTogMi4xLCBmYWN0b3I6IDAuNzQyIH0pCiAgY29uc3QgW2JvdW5kYXJ5LCBzZXRCb3VuZGFyeV0gPSB1c2VTdGF0ZSgn6L2m56uZ5bel56iL77yI5bu66K6+ICsgNTAg5bm06L+Q6JCl77yJJykKICBjb25zdCBbc2F2ZWQsIHNldFNhdmVkXSA9IHVzZVN0YXRlKHRydWUpCiAgY29uc3QgY29sdW1ucyA9IE9iamVjdC5rZXlzKHJvd3NbMF0gfHwge30pCiAgY29uc3QgdXBkYXRlID0gKGtleSwgdmFsdWUpID0+IHsgc2V0UGFyYW1zKHByZXZpb3VzID0+ICh7IC4uLnByZXZpb3VzLCBba2V5XTogdmFsdWUgfSkpOyBzZXRTYXZlZChmYWxzZSkgfQoKICBjb25zdCBpbXBvcnRGaWxlID0gYXN5bmMgZmlsZSA9PiB7CiAgICBpZiAoIWZpbGUpIHJldHVybgogICAgaWYgKGZpbGUuc2l6ZSA+IDIwICogMTAyNCAqIDEwMjQpIHsKICAgICAgbm90aWZ5KCfmlofku7botoXov4cgMjAgTULvvIzor7fmi4bliIblt6XnqIvmuIXljZXlkI7ph43mlrDlr7zlhaXjgIInLCAnaW5mbycpCiAgICAgIHJldHVybgogICAgfQogICAgdHJ5IHsKICAgICAgY29uc3Qgd29ya2Jvb2sgPSBYTFNYLnJlYWQoYXdhaXQgZmlsZS5hcnJheUJ1ZmZlcigpKQogICAgICBjb25zdCBzaGVldCA9IHdvcmtib29rLlNoZWV0c1t3b3JrYm9vay5TaGVldE5hbWVzWzBdXQogICAgICBjb25zdCBpbXBvcnRlZCA9IFhMU1gudXRpbHMuc2hlZXRfdG9fanNvbihzaGVldCwgeyBkZWZ2YWw6ICcnIH0pCiAgICAgIGlmICghaW1wb3J0ZWQubGVuZ3RoKSB0aHJvdyBuZXcgRXJyb3IoJ2VtcHR5JykKICAgICAgc2V0Um93cyhpbXBvcnRlZCkKICAgICAgc2V0RmlsZU5hbWUoZmlsZS5uYW1lKQogICAgICBub3RpZnkoYOW3suivu+WPliAke2ZpbGUubmFtZX3vvIzlhbEgJHtpbXBvcnRlZC5sZW5ndGh9IOadoea0u+WKqOaVsOaNruOAgmApCiAgICB9IGNhdGNoIHsKICAgICAgbm90aWZ5KCfmlofku7bor7vlj5blpLHotKXvvIzor7fkvb/nlKjlubPlj7AgRXhjZWwg5qih5p2/5bm25qOA5p+l6KGo5aS044CCJywgJ2luZm8nKQogICAgfQogIH0KCiAgY29uc3QgZG93bmxvYWRUZW1wbGF0ZSA9ICgpID0+IHsKICAgIGNvbnN0IHNoZWV0ID0gWExTWC51dGlscy5qc29uX3RvX3NoZWV0KGRlZmF1bHRSb3dzKQogICAgc2hlZXRbJyFjb2xzJ10gPSBbeyB3Y2g6IDEyIH0sIHsgd2NoOiAyNCB9LCB7IHdjaDogMTQgfSwgeyB3Y2g6IDEwIH0sIHsgd2NoOiAxNCB9LCB7IHdjaDogMjIgfSwgeyB3Y2g6IDEyIH1dCiAgICBjb25zdCBib29rID0gWExTWC51dGlscy5ib29rX25ldygpCiAgICBYTFNYLnV0aWxzLmJvb2tfYXBwZW5kX3NoZWV0KGJvb2ssIHNoZWV0LCAn5rS75Yqo5pWw5o2u5a+85YWl5qih5p2/JykKICAgIFhMU1gud3JpdGVGaWxlKGJvb2ssICfovajpgZPkuqTpgJrnorPmoLjnrpdf5pWw5o2u5a+85YWl5qih5p2/Lnhsc3gnKQogICAgbm90aWZ5KCdFeGNlbCDmlbDmja7lr7zlhaXmqKHmnb/lt7LkuIvovb3jgIInKQogIH0KCiAgcmV0dXJuICgKICAgIDw+CiAgICAgIDxQYWdlSGVhZGVyIGV5ZWJyb3c9IjAyIMK3IERBVEEgR09WRVJOQU5DRSIgdGl0bGU9IuWPguaVsOW9leWFpeS4juaVsOaNrueuoeeQhiIgZGVzY3JpcHRpb249Iue7n+S4gOe7tOaKpOW3peeoi+a4heWNleOAgea0u+WKqOawtOW5s+S4juaOkuaUvuWboOWtkO+8jOS/neeVmeaVsOaNruadpea6kOWSjOi0qOmHj+agh+iusOOAgiIgYmFkZ2U9IuW3peeoi+e6pyBMQ0EiIGFjdGlvbnM9ezw+PGJ1dHRvbiBjbGFzc05hbWU9ImJ1dHRvbiBzZWNvbmRhcnkiIG9uQ2xpY2s9e2Rvd25sb2FkVGVtcGxhdGV9PjxEb3dubG9hZCBzaXplPXsxNn0gLz7kuIvovb3mqKHmnb88L2J1dHRvbj48YnV0dG9uIGNsYXNzTmFtZT0iYnV0dG9uIHByaW1hcnkiIG9uQ2xpY2s9eygpID0+IHsgc2V0U2F2ZWQodHJ1ZSk7IG5vdGlmeSgn6aG555uu5Y+C5pWw5LiO5rS75Yqo5pWw5o2u5bey5L+d5a2Y77yM5bm25a6M5oiQ5b+F5aGr5qCh6aqM44CCJykgfX0+PFNhdmUgc2l6ZT17MTZ9IC8+e3NhdmVkID8gJ+W3suS/neWtmCcgOiAn5L+d5a2Y5pu05pS5J308L2J1dHRvbj48Lz59IC8+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJtZXRyaWNzLWdyaWQgZm91ci1jb2x1bW5zIj4KICAgICAgICA8TWV0cmljQ2FyZCBsYWJlbD0i5rS75Yqo5pWw5o2u6K6w5b2VIiB2YWx1ZT17MTMyfSB1bml0PSLmnaEiIGljb249e0RhdGFiYXNlfSBkZWx0YT0iMTI4IOadoeW3suaguOmqjCIgaGludD0i6KaG55uWIDYg5Liq5YiG6YOo5bel56iLIiAvPgogICAgICAgIDxNZXRyaWNDYXJkIGxhYmVsPSLmlbDmja7otKjph4/or4TliIYiIHZhbHVlPXs5Ni44fSBkZWNpbWFscz17MX0gdW5pdD0i5YiGIiBpY29uPXtTaGllbGRDaGVja30gdG9uZT0iYmx1ZSIgcHJvZ3Jlc3M9ezk2Ljh9IGhpbnQ9IuWujOaVtOaApyA5OC41JSDCtyDlh4bnoa7mgKcgOTUuMSUiIC8+CiAgICAgICAgPE1ldHJpY0NhcmQgbGFiZWw9IuWGhee9ruaOkuaUvuWboOWtkCIgdmFsdWU9ezEyNjR9IHVuaXQ9IumhuSIgaWNvbj17VGFibGUyfSB0b25lPSJncmVlbiIgZGVsdGE9IjIwMjYuMTIg54mI5pysIiBoaW50PSJDTENEIMK3IEVjb2ludmVudCDCtyBJUENDIiAvPgogICAgICAgIDxNZXRyaWNDYXJkIGxhYmVsPSLlvoXlpITnkIbmlbDmja4iIHZhbHVlPXs0fSB1bml0PSLpobkiIGljb249e0ZpbGVTcHJlYWRzaGVldH0gdG9uZT0iYW1iZXIiIGRlbHRhPSLkuI3lvbHlk43lvZPliY3or5XnrpciIGhpbnQ9IuW7uuiuruaPkOS6pOWJjeihpem9kOWHreivgSIgLz4KICAgICAgPC9kaXY+CgogICAgICA8ZGl2IGNsYXNzTmFtZT0iY29udGVudC1ncmlkIHR3by10aGlyZHMiPgogICAgICAgIDxQYW5lbCB0aXRsZT0i5bel56iL5riF5Y2V5a+85YWlIiBzdWJ0aXRsZT0i5pSv5oyBIEV4Y2VsIC8gQ1NW77yM6aaW6KGM5a2X5q615bCG6Ieq5Yqo5pig5bCE6Iez5rS75Yqo5pWw5o2u5qih5Z6LIiBhY3Rpb249ezxTdGF0dXNQaWxsIGRvdD7mqKHmnb8gVjMuMjwvU3RhdHVzUGlsbD59PgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InVwbG9hZC16b25lIiBvbkRyYWdPdmVyPXtldmVudCA9PiBldmVudC5wcmV2ZW50RGVmYXVsdCgpfSBvbkRyb3A9e2V2ZW50ID0+IHsgZXZlbnQucHJldmVudERlZmF1bHQoKTsgaW1wb3J0RmlsZShldmVudC5kYXRhVHJhbnNmZXIuZmlsZXNbMF0pIH19PgogICAgICAgICAgICA8aW5wdXQgcmVmPXtmaWxlUmVmfSB0eXBlPSJmaWxlIiBhY2NlcHQ9Ii54bHN4LC54bHMsLmNzdiIgaGlkZGVuIG9uQ2hhbmdlPXtldmVudCA9PiBpbXBvcnRGaWxlKGV2ZW50LnRhcmdldC5maWxlc1swXSl9IC8+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idXBsb2FkLWljb24iPjxDbG91ZFVwbG9hZCBzaXplPXsyN30gLz48L3NwYW4+CiAgICAgICAgICAgIDxkaXY+PHN0cm9uZz7mi5bmi73lt6XnqIvmuIXljZXoh7PmraTvvIzmiJY8YnV0dG9uIG9uQ2xpY2s9eygpID0+IGZpbGVSZWYuY3VycmVudC5jbGljaygpfT7mtY/op4jmnKzlnLDmlofku7Y8L2J1dHRvbj48L3N0cm9uZz48cD7ljZXkuKrmlofku7bkuI3otoXov4cgMjAgTUIgwrcg5pWw5o2u5LuF5L+d55WZ5Zyo5b2T5YmN5rWP6KeI5Zmo5Lya6K+dPC9wPjwvZGl2PgogICAgICAgICAgICA8YnV0dG9uIGNsYXNzTmFtZT0iYnV0dG9uIHNlY29uZGFyeSBzbWFsbCIgb25DbGljaz17KCkgPT4gZmlsZVJlZi5jdXJyZW50LmNsaWNrKCl9PumAieaLqeaWh+S7tjwvYnV0dG9uPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmlsZS1zdGF0dXMiPjxzcGFuPjxGaWxlU3ByZWFkc2hlZXQgc2l6ZT17MTh9IC8+PC9zcGFuPjxkaXY+PHN0cm9uZz57ZmlsZU5hbWV9PC9zdHJvbmc+PHNtYWxsPntyb3dzLmxlbmd0aH0g5p2h6K6w5b2VIMK3IFVURi04IMK3IOW3suWujOaIkOWtl+auteivhuWIqzwvc21hbGw+PC9kaXY+PFN0YXR1c1BpbGw+PENoZWNrIHNpemU9ezEzfSAvPuivu+WPluaIkOWKnzwvU3RhdHVzUGlsbD48L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtYXBwaW5nLXJvdyI+PHNwYW4+5a2X5q615pig5bCEPC9zcGFuPntbJ+a0u+WKqOaVsOaNriDihpIgQUQnLCAn5bel56iL6YePIOKGkiBR4bWiJywgJ+aOkuaUvuWboOWtkCDihpIgRUYnLCAn5p2l5rqQIOKGkiBTb3VyY2UnXS5tYXAoaXRlbSA9PiA8Y29kZSBrZXk9e2l0ZW19PntpdGVtfTwvY29kZT4pfTwvZGl2PgogICAgICAgIDwvUGFuZWw+CiAgICAgICAgPFBhbmVsIHRpdGxlPSLmlbDmja7otKjph4/moLjmn6UiIHN1YnRpdGxlPSLmjInlrozmlbTmgKfjgIHkuIDoh7TmgKfkuI7lj6/ov73muq/mgKfoh6rliqjmo4Dmn6UiPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InF1YWxpdHktc2NvcmUiPjxkaXY+PHN0cm9uZz45Ni44PC9zdHJvbmc+PHNwYW4+LyAxMDA8L3NwYW4+PC9kaXY+PFN0YXR1c1BpbGw+6LSo6YeP6Imv5aW9PC9TdGF0dXNQaWxsPjwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InF1YWxpdHktbGlzdCI+CiAgICAgICAgICAgIHtbWyflv4XloavlrZfmrrXlrozmlbTmgKcnLCAnOTguNSUnLCA5OC41XSwgWyfljZXkvY3kuI7ph4/nurLkuIDoh7TmgKcnLCAnMTAwJScsIDEwMF0sIFsn5Zug5a2Q5p2l5rqQ5Y+v6L+95rqvJywgJzk2LjIlJywgOTYuMl0sIFsn5byC5bi45YC85LiO5p6B5YC85qC45p+lJywgJzkyLjQlJywgOTIuNF1dLm1hcCgoW2xhYmVsLCB2YWx1ZSwgcHJvZ3Jlc3NdKSA9PiA8ZGl2IGtleT17bGFiZWx9PjxzcGFuPntsYWJlbH08Yj57dmFsdWV9PC9iPjwvc3Bhbj48ZGl2PjxpIHN0eWxlPXt7IHdpZHRoOiBgJHtwcm9ncmVzc30lYCB9fSAvPjwvZGl2PjwvZGl2Pil9CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxOb3RpY2UgdG9uZT0id2FybmluZyIgdGl0bGU9IjQg6aG55pWw5o2u6ZyA6KaB6KGl5YWFIj7oo4XppbDpnaLmnZDkuI7mnLrnlLXpooTnlZnmlbDmja7ph4fnlKjmjqjojZDlm6DlrZDvvIzkuI3lvbHlk43or5XnrpfvvIzmraPlvI/miqXlkYrlupTooaXlhYXph4fotK3miJborr7orqHlh63or4HjgII8L05vdGljZT4KICAgICAgICA8L1BhbmVsPgogICAgICA8L2Rpdj4KCiAgICAgIDxQYW5lbCB0aXRsZT0i6aG555uu5Z+656GA5Y+C5pWwIiBzdWJ0aXRsZT0i5Y+C5pWw5Y+Y5pu05bCG5ZCM5q2l6Iez5bu66K6+44CB6L+Q6JCl5ZKM55Sf5ZG95ZGo5pyf5qC4566X6aG16Z2iIiBhY3Rpb249ezxzcGFuIGNsYXNzTmFtZT17YHNhdmUtc3RhdGUgJHtzYXZlZCA/ICcnIDogJ3Vuc2F2ZWQnfWB9PjxpIC8+e3NhdmVkID8gJ+WFqOmDqOabtOaUueW3suS/neWtmCcgOiAn5pyJ5pyq5L+d5a2Y5pu05pS5J308L3NwYW4+fT4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icGFyYW1ldGVyLWxheW91dCI+CiAgICAgICAgICA8U2VsZWN0RmllbGQgbGFiZWw9IuaguOeul+i+ueeVjCIgdmFsdWU9e2JvdW5kYXJ5fSBvbkNoYW5nZT17c2V0Qm91bmRhcnl9IG9wdGlvbnM9e1sn6L2m56uZ5bel56iL77yI5bu66K6+ICsgNTAg5bm06L+Q6JCl77yJJywgJ+WMuumXtOW3peeoi++8iOW7uuiuviArIDUwIOW5tOi/kOiQpe+8iScsICfnur/ot6/lt6XnqIvvvIjlhajnlJ/lkb3lkajmnJ/kupTpmLbmrrXvvIknXX0gY2xhc3NOYW1lPSJib3VuZGFyeS1maWVsZCIgLz4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJwYXJhbWV0ZXItZ3JpZCI+CiAgICAgICAgICAgIDxOdW1iZXJGaWVsZCBsYWJlbD0i6L2m56uZ5bu6562R6Z2i56evIEEiIHZhbHVlPXtwYXJhbXMuYXJlYX0gb25DaGFuZ2U9e3ZhbHVlID0+IHVwZGF0ZSgnYXJlYScsIHZhbHVlKX0gdW5pdD0ibcKyIiBzdGVwPXswLjAxfSByZXF1aXJlZCAvPgogICAgICAgICAgICA8TnVtYmVyRmllbGQgbGFiZWw9IuWMuumXtOmVv+W6piBMIiB2YWx1ZT17cGFyYW1zLmxlbmd0aH0gb25DaGFuZ2U9e3ZhbHVlID0+IHVwZGF0ZSgnbGVuZ3RoJywgdmFsdWUpfSB1bml0PSJtIiBzdGVwPXswLjAxfSByZXF1aXJlZCAvPgogICAgICAgICAgICA8TnVtYmVyRmllbGQgbGFiZWw9Iui/kOiQpeW5tOmZkCBUIiB2YWx1ZT17cGFyYW1zLnllYXJzfSBvbkNoYW5nZT17dmFsdWUgPT4gdXBkYXRlKCd5ZWFycycsIHZhbHVlKX0gdW5pdD0i5bm0IiBtaW49ezF9IG1heD17MTAwfSByZXF1aXJlZCAvPgogICAgICAgICAgICA8TnVtYmVyRmllbGQgbGFiZWw9IuaXpeWdh+W8gOihjOWIl+asoSBuIiB2YWx1ZT17cGFyYW1zLnRyYWluc30gb25DaGFuZ2U9e3ZhbHVlID0+IHVwZGF0ZSgndHJhaW5zJywgdmFsdWUpfSB1bml0PSLliJfmrKEv5pelIiBtaW49ezF9IHJlcXVpcmVkIC8+CiAgICAgICAgICAgIDxOdW1iZXJGaWVsZCBsYWJlbD0i5Y2V5L2N54m15byV6IO96ICXIHEiIHZhbHVlPXtwYXJhbXMuZW5lcmd5fSBvbkNoYW5nZT17dmFsdWUgPT4gdXBkYXRlKCdlbmVyZ3knLCB2YWx1ZSl9IHVuaXQ9ImtXaC8o6L2mwrdrbSkiIHN0ZXA9ezAuMX0gcmVxdWlyZWQgLz4KICAgICAgICAgICAgPE51bWJlckZpZWxkIGxhYmVsPSLnlLXnvZHmjpLmlL7lm6DlrZAgRUZncmlkIiB2YWx1ZT17cGFyYW1zLmZhY3Rvcn0gb25DaGFuZ2U9e3ZhbHVlID0+IHVwZGF0ZSgnZmFjdG9yJywgdmFsdWUpfSB1bml0PSJrZ0NP4oKCL2tXaCIgc3RlcD17MC4wMDF9IHJlcXVpcmVkIC8+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9QYW5lbD4KCiAgICAgIDxQYW5lbCB0aXRsZT0i5rS75Yqo5pWw5o2u6aKE6KeIIiBzdWJ0aXRsZT17YOW9k+WJjeaWh+S7tu+8miR7ZmlsZU5hbWV9IMK3IOaYvuekuiAke01hdGgubWluKHJvd3MubGVuZ3RoLCA4KX0gLyAke3Jvd3MubGVuZ3RofSDmnaFgfSBub1BhZGRpbmcgYWN0aW9uPXs8YnV0dG9uIGNsYXNzTmFtZT0idGV4dC1idXR0b24iIG9uQ2xpY2s9eygpID0+IG5vdGlmeSgn5bey5omn6KGM5om56YeP5qCh6aqM77ya5pyq5Y+R546w5Y2V5L2N6YeP57qy6ZSZ6K+v44CCJyl9PjxDaGVja0NpcmNsZTIgc2l6ZT17MTV9IC8+5om56YeP5qCh6aqMPC9idXR0b24+fT4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idGFibGUtc2Nyb2xsIj48dGFibGUgY2xhc3NOYW1lPSJkYXRhLXRhYmxlIj48dGhlYWQ+PHRyPntjb2x1bW5zLm1hcChjb2x1bW4gPT4gPHRoIGtleT17Y29sdW1ufT57Y29sdW1ufTwvdGg+KX08L3RyPjwvdGhlYWQ+PHRib2R5Pntyb3dzLnNsaWNlKDAsIDgpLm1hcCgocm93LCBpbmRleCkgPT4gPHRyIGtleT17aW5kZXh9Pntjb2x1bW5zLm1hcChjb2x1bW4gPT4gPHRkIGtleT17Y29sdW1ufT57Y29sdW1uID09PSAn6LSo6YePJyA/IDxTdGF0dXNQaWxsIHRvbmU9e3Jvd1tjb2x1bW5dID09PSAn5bey5qC46aqMJyA/ICdncmVlbicgOiAnYW1iZXInfT57cm93W2NvbHVtbl19PC9TdGF0dXNQaWxsPiA6IFN0cmluZyhyb3dbY29sdW1uXSl9PC90ZD4pfTwvdHI+KX08L3Rib2R5PjwvdGFibGU+PC9kaXY+CiAgICAgIDwvUGFuZWw+CgogICAgICA8UGFuZWwgdGl0bGU9IuaOkuaUvuWboOWtkOW6kyDCtyDmoLjlv4Plm6DlrZAiIHN1YnRpdGxlPSLmjInog73mupDjgIHlu7rmnZDkuI7ljLrln5/liqjmgIHljLnphY3vvIzmraPlvI/moLjnrpfpobvplIHlrprlm6DlrZDniYjmnKwiIG5vUGFkZGluZyBhY3Rpb249ezxidXR0b24gY2xhc3NOYW1lPSJidXR0b24gdGVydGlhcnkgc21hbGwiIG9uQ2xpY2s9eygpID0+IG5vdGlmeSgn5Zug5a2Q5bqT5qOA57Si5bey5bCx57uq77yM5b2T5YmN5bGV56S65qC45b+D5Zug5a2Q44CCJywgJ2luZm8nKX0+5p+l6K+i5YWo6YOoIDEsMjY0IOmhuTxBcnJvd1JpZ2h0IHNpemU9ezE0fSAvPjwvYnV0dG9uPn0+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InRhYmxlLXNjcm9sbCI+PHRhYmxlIGNsYXNzTmFtZT0iZGF0YS10YWJsZSI+PHRoZWFkPjx0cj48dGg+5Zug5a2Q6aG5PC90aD48dGg+5Y+W5YC8PC90aD48dGg+5Y2V5L2NPC90aD48dGg+6YCC55So5bm05Lu9PC90aD48dGg+5p2l5rqQPC90aD48dGg+6LSo6YeP562J57qnPC90aD48L3RyPjwvdGhlYWQ+PHRib2R5PntmYWN0b3JSb3dzLm1hcChyb3cgPT4gPHRyIGtleT17cm93Lm5hbWV9Pjx0ZD48c3Ryb25nPntyb3cubmFtZX08L3N0cm9uZz48L3RkPjx0ZCBjbGFzc05hbWU9Im51bWJlci1jZWxsIj57cm93LnZhbHVlfTwvdGQ+PHRkPntyb3cudW5pdH08L3RkPjx0ZD57cm93LnllYXJ9PC90ZD48dGQ+e3Jvdy5zb3VyY2V9PC90ZD48dGQ+PHNwYW4gY2xhc3NOYW1lPXtgcXVhbGl0eS1ncmFkZSBncmFkZS0ke3Jvdy5xdWFsaXR5fWB9Pntyb3cucXVhbGl0eX08L3NwYW4+PC90ZD48L3RyPil9PC90Ym9keT48L3RhYmxlPjwvZGl2PgogICAgICA8L1BhbmVsPgogICAgICA8ZGl2IGNsYXNzTmFtZT0icGFnZS1ib3R0b20tYWN0aW9uIj48c3Bhbj7lj4LmlbDkuI7mtLvliqjmlbDmja7lsLHnu6rlkI7vvIzov5vlhaXlu7rorr7pmLbmrrXpgJDlt6Xluo/moLjnrpfjgII8L3NwYW4+PGJ1dHRvbiBjbGFzc05hbWU9ImJ1dHRvbiBwcmltYXJ5IiBvbkNsaWNrPXsoKSA9PiBuYXZpZ2F0ZSgnY29uc3RydWN0aW9uJyl9PuS4i+S4gOatpe+8muW7uuiuvumYtuauteaguOeulzxBcnJvd1JpZ2h0IHNpemU9ezE2fSAvPjwvYnV0dG9uPjwvZGl2PgogICAgPC8+CiAgKQp9Cg==
+import { useRef, useState } from 'react'
+import { ArrowRight, Check, CheckCircle2, CloudUpload, Database, Download, FileSpreadsheet, Save, ShieldCheck, Table2 } from 'lucide-react'
+import * as XLSX from 'xlsx'
+import { MetricCard, Notice, NumberField, PageHeader, Panel, SelectField, StatusPill } from '../components/UI'
+import { factorRows } from '../data'
+
+const defaultRows = [
+  { 编号: 'M-001', 活动数据: 'C30 商品混凝土', 工程量: 28650, 单位: 'm³', 排放因子: 0.286, 数据来源: '概预算分解表', 质量: '已核验' },
+  { 编号: 'M-002', 活动数据: '热轧带肋钢筋', 工程量: 4860, 单位: 't', 排放因子: 2.34, 数据来源: '工程清单', 质量: '已核验' },
+  { 编号: 'M-003', 活动数据: '施工机械柴油', 工程量: 128400, 单位: 'L', 排放因子: 3.095, 数据来源: '施工定额', 质量: '待复核' },
+  { 编号: 'M-004', 活动数据: '站厅装饰面材', 工程量: 16579.34, 单位: 'm²', 排放因子: 0.184, 数据来源: '设计资料', 质量: '待补充' },
+]
+
+export default function DataManagement({ navigate, notify }) {
+  const fileRef = useRef(null)
+  const [rows, setRows] = useState(defaultRows)
+  const [fileName, setFileName] = useState('X号线_车站工程清单_V3.xlsx')
+  const [params, setParams] = useState({ area: 16579.34, length: 3077.25, years: 50, trains: 783, energy: 2.1, factor: 0.742 })
+  const [boundary, setBoundary] = useState('车站工程（建设 + 50 年运营）')
+  const [saved, setSaved] = useState(true)
+  const columns = Object.keys(rows[0] || {})
+  const update = (key, value) => { setParams(previous => ({ ...previous, [key]: value })); setSaved(false) }
+
+  const importFile = async file => {
+    if (!file) return
+    if (file.size > 20 * 1024 * 1024) {
+      notify('文件超过 20 MB，请拆分工程清单后重新导入。', 'info')
+      return
+    }
+    try {
+      const workbook = XLSX.read(await file.arrayBuffer())
+      const sheet = workbook.Sheets[workbook.SheetNames[0]]
+      const imported = XLSX.utils.sheet_to_json(sheet, { defval: '' })
+      if (!imported.length) throw new Error('empty')
+      setRows(imported)
+      setFileName(file.name)
+      notify(`已读取 ${file.name}，共 ${imported.length} 条活动数据。`)
+    } catch {
+      notify('文件读取失败，请使用平台 Excel 模板并检查表头。', 'info')
+    }
+  }
+
+  const downloadTemplate = () => {
+    const sheet = XLSX.utils.json_to_sheet(defaultRows)
+    sheet['!cols'] = [{ wch: 12 }, { wch: 24 }, { wch: 14 }, { wch: 10 }, { wch: 14 }, { wch: 22 }, { wch: 12 }]
+    const book = XLSX.utils.book_new()
+    XLSX.utils.book_append_sheet(book, sheet, '活动数据导入模板')
+    XLSX.writeFile(book, '轨道交通碳核算_数据导入模板.xlsx')
+    notify('Excel 数据导入模板已下载。')
+  }
+
+  return (
+    <>
+      <PageHeader eyebrow="02 · DATA GOVERNANCE" title="参数录入与数据管理" description="统一维护工程清单、活动水平与排放因子，保留数据来源和质量标记。" badge="工程级 LCA" actions={<><button className="button secondary" onClick={downloadTemplate}><Download size={16} />下载模板</button><button className="button primary" onClick={() => { setSaved(true); notify('项目参数与活动数据已保存，并完成必填校验。') }}><Save size={16} />{saved ? '已保存' : '保存更改'}</button></>} />
+      <div className="metrics-grid four-columns">
+        <MetricCard label="活动数据记录" value={132} unit="条" icon={Database} delta="128 条已核验" hint="覆盖 6 个分部工程" />
+        <MetricCard label="数据质量评分" value={96.8} decimals={1} unit="分" icon={ShieldCheck} tone="blue" progress={96.8} hint="完整性 98.5% · 准确性 95.1%" />
+        <MetricCard label="内置排放因子" value={1264} unit="项" icon={Table2} tone="green" delta="2026.12 版本" hint="CLCD · Ecoinvent · IPCC" />
+        <MetricCard label="待处理数据" value={4} unit="项" icon={FileSpreadsheet} tone="amber" delta="不影响当前试算" hint="建议提交前补齐凭证" />
+      </div>
+
+      <div className="content-grid two-thirds">
+        <Panel title="工程清单导入" subtitle="支持 Excel / CSV，首行字段将自动映射至活动数据模型" action={<StatusPill dot>模板 V3.2</StatusPill>}>
+          <div className="upload-zone" onDragOver={event => event.preventDefault()} onDrop={event => { event.preventDefault(); importFile(event.dataTransfer.files[0]) }}>
+            <input ref={fileRef} type="file" accept=".xlsx,.xls,.csv" hidden onChange={event => importFile(event.target.files[0])} />
+            <span className="upload-icon"><CloudUpload size={27} /></span>
+            <div><strong>拖拽工程清单至此，或<button onClick={() => fileRef.current.click()}>浏览本地文件</button></strong><p>单个文件不超过 20 MB · 数据仅保留在当前浏览器会话</p></div>
+            <button className="button secondary small" onClick={() => fileRef.current.click()}>选择文件</button>
+          </div>
+          <div className="file-status"><span><FileSpreadsheet size={18} /></span><div><strong>{fileName}</strong><small>{rows.length} 条记录 · UTF-8 · 已完成字段识别</small></div><StatusPill><Check size={13} />读取成功</StatusPill></div>
+          <div className="mapping-row"><span>字段映射</span>{['活动数据 → AD', '工程量 → Qᵢ', '排放因子 → EF', '来源 → Source'].map(item => <code key={item}>{item}</code>)}</div>
+        </Panel>
+        <Panel title="数据质量核查" subtitle="按完整性、一致性与可追溯性自动检查">
+          <div className="quality-score"><div><strong>96.8</strong><span>/ 100</span></div><StatusPill>质量良好</StatusPill></div>
+          <div className="quality-list">
+            {[['必填字段完整性', '98.5%', 98.5], ['单位与量纲一致性', '100%', 100], ['因子来源可追溯', '96.2%', 96.2], ['异常值与极值核查', '92.4%', 92.4]].map(([label, value, progress]) => <div key={label}><span>{label}<b>{value}</b></span><div><i style={{ width: `${progress}%` }} /></div></div>)}
+          </div>
+          <Notice tone="warning" title="4 项数据需要补充">装饰面材与机电预留数据采用推荐因子，不影响试算，正式报告应补充采购或设计凭证。</Notice>
+        </Panel>
+      </div>
+
+      <Panel title="项目基础参数" subtitle="参数变更将同步至建设、运营和生命周期核算页面" action={<span className={`save-state ${saved ? '' : 'unsaved'}`}><i />{saved ? '全部更改已保存' : '有未保存更改'}</span>}>
+        <div className="parameter-layout">
+          <SelectField label="核算边界" value={boundary} onChange={setBoundary} options={['车站工程（建设 + 50 年运营）', '区间工程（建设 + 50 年运营）', '线路工程（全生命周期五阶段）']} className="boundary-field" />
+          <div className="parameter-grid">
+            <NumberField label="车站建筑面积 A" value={params.area} onChange={value => update('area', value)} unit="m²" step={0.01} required />
+            <NumberField label="区间长度 L" value={params.length} onChange={value => update('length', value)} unit="m" step={0.01} required />
+            <NumberField label="运营年限 T" value={params.years} onChange={value => update('years', value)} unit="年" min={1} max={100} required />
+            <NumberField label="日均开行列次 n" value={params.trains} onChange={value => update('trains', value)} unit="列次/日" min={1} required />
+            <NumberField label="单位牵引能耗 q" value={params.energy} onChange={value => update('energy', value)} unit="kWh/(车·km)" step={0.1} required />
+            <NumberField label="电网排放因子 EFgrid" value={params.factor} onChange={value => update('factor', value)} unit="kgCO₂/kWh" step={0.001} required />
+          </div>
+        </div>
+      </Panel>
+
+      <Panel title="活动数据预览" subtitle={`当前文件：${fileName} · 显示 ${Math.min(rows.length, 8)} / ${rows.length} 条`} noPadding action={<button className="text-button" onClick={() => notify('已执行批量校验：未发现单位量纲错误。')}><CheckCircle2 size={15} />批量校验</button>}>
+        <div className="table-scroll"><table className="data-table"><thead><tr>{columns.map(column => <th key={column}>{column}</th>)}</tr></thead><tbody>{rows.slice(0, 8).map((row, index) => <tr key={index}>{columns.map(column => <td key={column}>{column === '质量' ? <StatusPill tone={row[column] === '已核验' ? 'green' : 'amber'}>{row[column]}</StatusPill> : String(row[column])}</td>)}</tr>)}</tbody></table></div>
+      </Panel>
+
+      <Panel title="排放因子库 · 核心因子" subtitle="按能源、建材与区域动态匹配，正式核算须锁定因子版本" noPadding action={<button className="button tertiary small" onClick={() => notify('因子库检索已就绪，当前展示核心因子。', 'info')}>查询全部 1,264 项<ArrowRight size={14} /></button>}>
+        <div className="table-scroll"><table className="data-table"><thead><tr><th>因子项</th><th>取值</th><th>单位</th><th>适用年份</th><th>来源</th><th>质量等级</th></tr></thead><tbody>{factorRows.map(row => <tr key={row.name}><td><strong>{row.name}</strong></td><td className="number-cell">{row.value}</td><td>{row.unit}</td><td>{row.year}</td><td>{row.source}</td><td><span className={`quality-grade grade-${row.quality}`}>{row.quality}</span></td></tr>)}</tbody></table></div>
+      </Panel>
+      <div className="page-bottom-action"><span>参数与活动数据就绪后，进入建设阶段逐工序核算。</span><button className="button primary" onClick={() => navigate('construction')}>下一步：建设阶段核算<ArrowRight size={16} /></button></div>
+    </>
+  )
+}

@@ -1,1 +1,80 @@
-ZXhwb3J0IGNvbnN0IENPTE9SUyA9IHsKICBncmVlbjogJyMxNTlhODMnLAogIGdyZWVuTGlnaHQ6ICcjNzJjN2E4JywKICBibHVlOiAnIzRjODhhNScsCiAgbmF2eTogJyMxNzNlNTInLAogIGFtYmVyOiAnI2Q2YTE0YScsCiAgcmVkOiAnI2Q1NmQ2NCcsCiAgZ3JheTogJyNhNGIyYjcnLAp9CgpleHBvcnQgY29uc3QgY29uc3RydWN0aW9uUm93cyA9IFsKICB7IGlkOiAnQy0wMScsIGNhdGVnb3J5OiAn5Zu05oqk57uT5p6EJywgaXRlbTogJ+WcsOS4i+i/nue7reWimScsIHVuaXQ6ICdtwrMnLCBxdWFudGl0eTogMTI4NDAsIG1hdGVyaWFsOiAxMjY4MC4yNCwgbWFjaGluZXJ5OiA5MjUuNjAsIHNvdXJjZTogJ0NMQ0QgMjAyMycgfSwKICB7IGlkOiAnQy0wMicsIGNhdGVnb3J5OiAn5Li75L2T57uT5p6EJywgaXRlbTogJ+mSoueti+a3t+WHneWcn+S4u+S9kycsIHVuaXQ6ICdtwrMnLCBxdWFudGl0eTogMjg2NTAsIG1hdGVyaWFsOiAxNTMyMC42MCwgbWFjaGluZXJ5OiA4NDIuMzYsIHNvdXJjZTogJ0dCL1QgNTEzNjYnIH0sCiAgeyBpZDogJ0MtMDMnLCBjYXRlZ29yeTogJ+Wcn+aWueW3peeoiycsIGl0ZW06ICfln7rlnZHlvIDmjJbkuI7lm57loasnLCB1bml0OiAnbcKzJywgcXVhbnRpdHk6IDc2MzIwLCBtYXRlcmlhbDogNjg0Mi4zMCwgbWFjaGluZXJ5OiAxMjY1LjQwLCBzb3VyY2U6ICfmlr3lt6Xlrprpop0nIH0sCiAgeyBpZDogJ0MtMDQnLCBjYXRlZ29yeTogJ+mYsuawtOW3peeoiycsIGl0ZW06ICfnu5PmnoTpmLLmsLTkuI7mraLmsLQnLCB1bml0OiAnbcKyJywgcXVhbnRpdHk6IDE4OTYwLCBtYXRlcmlhbDogNDIxNS42MCwgbWFjaGluZXJ5OiAzNjIuODAsIHNvdXJjZTogJ0NMQ0QgMjAyMycgfSwKICB7IGlkOiAnQy0wNScsIGNhdGVnb3J5OiAn6KOF6aWw6KOF5L+uJywgaXRlbTogJ+ermeWOheermeWPsOijhemlsCcsIHVuaXQ6ICdtwrInLCBxdWFudGl0eTogMTY1NzkuMzQsIG1hdGVyaWFsOiA1MjIwLjQ1LCBtYWNoaW5lcnk6IDQyOC42MCwgc291cmNlOiAnRWNvaW52ZW50IDMuMycgfSwKICB7IGlkOiAnQy0wNicsIGNhdGVnb3J5OiAn5py655S16aKE55WZJywgaXRlbTogJ+acuueUtemihOeVmemihOWfiycsIHVuaXQ6ICfpobknLCBxdWFudGl0eTogMSwgbWF0ZXJpYWw6IDM3ODYuNTAsIG1hY2hpbmVyeTogNjQ1Ljg5LCBzb3VyY2U6ICflt6XnqIvmuIXljZUnIH0sCl0ubWFwKHJvdyA9PiAoeyAuLi5yb3csIHRvdGFsOiByb3cubWF0ZXJpYWwgKyByb3cubWFjaGluZXJ5IH0pKQoKZXhwb3J0IGNvbnN0IGZhY3RvclJvd3MgPSBbCiAgeyBuYW1lOiAn5Yy65Z+f55S1572RIENP4oKCIOaOkuaUvuWboOWtkCcsIHZhbHVlOiAnMC43NDInLCB1bml0OiAna2dDT+KCgi9rV2gnLCB5ZWFyOiAnMjAyMCcsIHNvdXJjZTogJ+eUn+aAgeeOr+Wig+mDqOWMuuWfn+eUtee9keWboOWtkCcsIHF1YWxpdHk6ICdBJyB9LAogIHsgbmFtZTogJ+aZrumAmuehhemFuOebkOawtOazpScsIHZhbHVlOiAnMC43MzUnLCB1bml0OiAna2dDT+KCgmUva2cnLCB5ZWFyOiAnMjAyMycsIHNvdXJjZTogJ0NMQ0QnLCBxdWFsaXR5OiAnQScgfSwKICB7IG5hbWU6ICfng63ovafluKbogovpkqLnrYsnLCB2YWx1ZTogJzIuMzQwJywgdW5pdDogJ2tnQ0/igoJlL2tnJywgeWVhcjogJzIwMjMnLCBzb3VyY2U6ICdDTENEIC8gRWNvaW52ZW50JywgcXVhbGl0eTogJ0InIH0sCiAgeyBuYW1lOiAn5ZWG5ZOB5re35Yed5ZyfIEMzMCcsIHZhbHVlOiAnMC4yODYnLCB1bml0OiAna2dDT+KCgmUva2cnLCB5ZWFyOiAnMjAyMycsIHNvdXJjZTogJ0dCL1QgNTEzNjYnLCBxdWFsaXR5OiAnQScgfSwKICB7IG5hbWU6ICfmn7TmsrnvvIjmlr3lt6XmnLrmorDvvIknLCB2YWx1ZTogJzMuMDk1JywgdW5pdDogJ2tnQ0/igoJlL0wnLCB5ZWFyOiAnMjAyMicsIHNvdXJjZTogJ0lQQ0MgQVI1JywgcXVhbGl0eTogJ0EnIH0sCl0KCmV4cG9ydCBjb25zdCB0ZWNobm9sb2dpZXMgPSBbCiAgeyBpZDogJ2dlb3RoZXJtYWwnLCBuYW1lOiAn5rWF5bGC5Zyw54Ot6IO95Yip55SoJywgc2hvcnQ6ICfmtYXlsYLlnLDng60nLCBjYXRlZ29yeTogJ+i9puermeiDvea6kCcsIHJhdGU6IDcsIHJlZHVjdGlvbjogMTgxLjQwLCBpbnZlc3RtZW50OiA0MjAsIHNhdmluZzogMzYuOCwgZGVzY3JpcHRpb246ICfliKnnlKjlnLDln4vnrqHmjaLng63ns7vnu5/mm7/ku6Ppg6jliIbkvKDnu5/lhrfng63mupDvvIzpmY3kvY7ovabnq5nnqbrosIPlhajlubTog73ogJfjgIInLCBjb2xvcjogJyMxNTlhODMnIH0sCiAgeyBpZDogJ3BsYW50JywgbmFtZTogJ+mrmOaViOWItuWGt+acuuaIvycsIHNob3J0OiAn6auY5pWI5py65oi/JywgY2F0ZWdvcnk6ICfpgJrpo47nqbrosIMnLCByYXRlOiAxMCwgcmVkdWN0aW9uOiAyNTkuMTAsIGludmVzdG1lbnQ6IDY4MCwgc2F2aW5nOiA1OC40LCBkZXNjcmlwdGlvbjogJ+mAmui/h+S4u+acuue+pOaOp+OAgeawtOazteWPmOmikeS4jui+k+mFjeezu+e7n+S8mOWMlu+8jOaPkOWNh+WItuWGt+ermee7vOWQiOiDveaViOOAgicsIGNvbG9yOiAnIzRjODhhNScgfSwKICB7IGlkOiAndHJhY3Rpb24nLCBuYW1lOiAn5YiX6L2m54m15byV6IqC6IO9Jywgc2hvcnQ6ICfnibXlvJXoioLog70nLCBjYXRlZ29yeTogJ+WIl+i9pui/kOihjCcsIHJhdGU6IDE1LCByZWR1Y3Rpb246IDIwNS41NiwgaW52ZXN0bWVudDogMzUwLCBzYXZpbmc6IDQ5LjMsIGRlc2NyaXB0aW9uOiAn5LyY5YyW6YCf5bqm5puy57q/5LiO5YGc56uZ5pe25YiG77yM5YeP5bCR5Yy66Ze054m15byV6IO96ICX5bm25YW86aG+5pyN5Yqh6LSo6YeP44CCJywgY29sb3I6ICcjZDZhMTRhJyB9LAogIHsgaWQ6ICdyZWdlbicsIG5hbWU6ICflho3nlJ/liLbliqjog73ph4/lm57mlLYnLCBzaG9ydDogJ+WGjeeUn+WItuWKqCcsIGNhdGVnb3J5OiAn5YiX6L2m6L+Q6KGMJywgcmF0ZTogMTIsIHJlZHVjdGlvbjogMTI2LjgwLCBpbnZlc3RtZW50OiA1MTAsIHNhdmluZzogMzEuNiwgZGVzY3JpcHRpb246ICfphY3nva7og73ppojoo4Xnva7lubbljY/osIPnm7jpgrvliJfovabov5DooYzvvIzmj5DljYfliLbliqjog73ph4/lm57ppojliKnnlKjnjofjgIInLCBjb2xvcjogJyM3YTkxYmEnIH0sCiAgeyBpZDogJ2xpZ2h0aW5nJywgbmFtZTogJ+aZuuiDveeFp+aYjuaOp+WIticsIHNob3J0OiAn5pm66IO954Wn5piOJywgY2F0ZWdvcnk6ICfovabnq5nliqjlipsnLCByYXRlOiAxOCwgcmVkdWN0aW9uOiA5NC42MCwgaW52ZXN0bWVudDogMTgwLCBzYXZpbmc6IDI0LjEsIGRlc2NyaXB0aW9uOiAn5Z+65LqO5a6i5rWB5a+G5bqm44CB5YiX6L2m5Yiw5Y+R5LiO5aSp54S26YeH5YWJ5YiG5Yy66LCD6IqC54Wn5piO5Yqf546H44CCJywgY29sb3I6ICcjNzJjN2E4JyB9LApdCgpleHBvcnQgY29uc3QgaGlzdG9yeURhdGEgPSB7CiAgeWVhcnM6IFsyMDE1LCAyMDE2LCAyMDE3LCAyMDE4LCAyMDE5LCAyMDIwLCAyMDIxLCAyMDIyLCAyMDIzXSwKICBlbWlzc2lvbnM6IFsxNy41OSwgMjEuMTAsIDI1LjgzLCAyNi40NiwgMzAuODcsIDM0LjU2LCA0Mi42OSwgNDkuNjYsIDUxLjc1XSwKICBlZmZpY2llbmN5OiBbMy40MywgMy4wOSwgMi43NCwgMy4wMiwgMi45NywgMi4xMiwgMi4yOCwgMS41OSwgMi4xN10sCiAgZ2RwSW5kZXg6IFsxMDAsIDEwOC40LCAxMTguMiwgMTI3LjYsIDEzNy41LCAxNDAuOCwgMTUzLjcsIDE2Ni4yLCAxODEuNV0sCiAgZ3JpZEZhY3RvcjogWzAuNzQyLCAwLjcxMiwgMC42ODUsIDAuNjU1LCAwLjYyNCwgMC41ODEsIDAuNTU2LCAwLjUyOCwgMC41MDNdLAp9CgpleHBvcnQgY29uc3QgcmVnaW9uYWxGYWN0b3JzID0gWwogIHsgbmFtZTogJ+WNjuWMlycsIHZhbHVlOiAwLjYzNjEgfSwKICB7IG5hbWU6ICfkuJzljJcnLCB2YWx1ZTogMC41MTIyIH0sCiAgeyBuYW1lOiAn5Y2O5LicJywgdmFsdWU6IDAuNTUwMCB9LAogIHsgbmFtZTogJ+WNjuS4rScsIHZhbHVlOiAwLjUyNzEgfSwKICB7IG5hbWU6ICfopb/ljJcnLCB2YWx1ZTogMC41NTQzIH0sCiAgeyBuYW1lOiAn5Y2X5pa5JywgdmFsdWU6IDAuNDA0MiB9LAogIHsgbmFtZTogJ+ilv+WNlycsIHZhbHVlOiAwLjI0NzIgfSwKXQoKZXhwb3J0IGNvbnN0IHN0YXRpb25SYW5raW5nID0gWwogIHsgbmFtZTogJ+S4pOi3r+WPoycsIHZhbHVlOiAwLjEyOCB9LAogIHsgbmFtZTogJ+eJm+inkuaysScsIHZhbHVlOiAwLjE0MiB9LAogIHsgbmFtZTogJ+ingumfs+ahpScsIHZhbHVlOiAwLjE1MyB9LAogIHsgbmFtZTogJ+e6ouaXl+ays+aynycsIHZhbHVlOiAwLjE2OCB9LAogIHsgbmFtZTogJ+mHjeW6huWMl+ermScsIHZhbHVlOiAwLjE4NCB9LAogIHsgbmFtZTogJ+axn+WMl+acuuWcuicsIHZhbHVlOiAwLjE5NyB9LApdCgpleHBvcnQgY29uc3Qgc2NlbmFyaW9Db21wYXJpc29uID0gWwogIHsgaWQ6ICdBJywgbmFtZTogJ+WfuuWHhuaDheaZrycsIHRvdGFsOiAxODIwOTEuODQsIGFubnVhbDogMCwgY29zdDogMCwgcmVkdWN0aW9uOiAwLCBvcGVyYXRpb246IDcxLjE1LCBkZXNjcmlwdGlvbjogJ+e7tOaMgeaXouacieiuvuWkh+S4jui/kOihjOaWueahiCcgfSwKICB7IGlkOiAnQicsIG5hbWU6ICfljY/lkIzlh4/mjpLmg4Xmma8nLCB0b3RhbDogMTQ5Nzg4Ljg0LCBhbm51YWw6IDY0Ni4wNiwgY29zdDogMTQ1MCwgcmVkdWN0aW9uOiAxNy43NCwgb3BlcmF0aW9uOiA2NC41NiwgZGVzY3JpcHRpb246ICfmtYXlsYLlnLDng60gKyDpq5jmlYjmnLrmiL8gKyDnibXlvJXoioLog70nIH0sCiAgeyBpZDogJ0MnLCBuYW1lOiAn5rex5bqm5L2O56Kz5oOF5pmvJywgdG90YWw6IDEzNjU0OC42MCwgYW5udWFsOiA4NjcuMDYsIGNvc3Q6IDE5NjAsIHJlZHVjdGlvbjogMjUuMDEsIG9wZXJhdGlvbjogNjEuNDIsIGRlc2NyaXB0aW9uOiAn5Y2P5ZCM5pa55qGI5Y+g5Yqg5YaN55Sf5Yi25Yqo5LiO5pm66IO954Wn5piOJyB9LApdCgpleHBvcnQgY29uc3QgcmVwb3J0U2VjdGlvbnMgPSBbCiAgeyBpZDogJ2JvdW5kYXJ5JywgbmFtZTogJ+aguOeul+i+ueeVjOS4juaWueazleWtpicsIGRldGFpbDogJ0xDQSDkupTpmLbmrrXjgIE1MCDlubTov5DokKXmnJ/jgIHmlbDmja7mnaXmupDkuI7kuI3noa7lrprluqYnIH0sCiAgeyBpZDogJ2ludmVudG9yeScsIG5hbWU6ICfmtLvliqjmlbDmja7kuI7lm6DlrZDmuIXljZUnLCBkZXRhaWw6ICflt6XnqIvph4/jgIHog73ogJfjgIHmnZDmlpnkuI7ljLrln5/nlLXnvZHmjpLmlL7lm6DlrZAnIH0sCiAgeyBpZDogJ2xpZmVjeWNsZScsIG5hbWU6ICflhajnlJ/lkb3lkajmnJ/moLjnrpfnu5PmnpwnLCBkZXRhaWw6ICfpmLbmrrXmnoTmiJDjgIHljZXkvY3lvLrluqbkuI7mlofnjK7moYjkvovlr7nmoIcnIH0sCiAgeyBpZDogJ3NjZW5hcmlvJywgbmFtZTogJ+WHj+aOkuaDheaZr+S4juaKgOacr+e7j+a1juaApycsIGRldGFpbDogJ+aKgOacr+e7hOWQiOOAgeW5tOWHj+eis+mHj+OAgeaKlei1hOS4juWbnuaUtuacnycgfSwKICB7IGlkOiAnb3B0aW1pemF0aW9uJywgbmFtZTogJ+WIl+i9pui/kOihjOS8mOWMluW7uuiuricsIGRldGFpbDogJ+WPkei9pumXtOmalOOAgeebruagh+adg+mHjeS4juaVj+aEn+aAp+WIhuaekCcgfSwKXQoKZXhwb3J0IGNvbnN0IGZvcm1hdE51bWJlciA9ICh2YWx1ZSwgZGlnaXRzID0gMikgPT4gTnVtYmVyKHZhbHVlKS50b0xvY2FsZVN0cmluZygnemgtQ04nLCB7CiAgbWluaW11bUZyYWN0aW9uRGlnaXRzOiBkaWdpdHMsCiAgbWF4aW11bUZyYWN0aW9uRGlnaXRzOiBkaWdpdHMsCn0pCg==
+export const COLORS = {
+  green: '#159a83',
+  greenLight: '#72c7a8',
+  blue: '#4c88a5',
+  navy: '#173e52',
+  amber: '#d6a14a',
+  red: '#d56d64',
+  gray: '#a4b2b7',
+}
+
+export const constructionRows = [
+  { id: 'C-01', category: '围护结构', item: '地下连续墙', unit: 'm³', quantity: 12840, material: 12680.24, machinery: 925.60, source: 'CLCD 2023' },
+  { id: 'C-02', category: '主体结构', item: '钢筋混凝土主体', unit: 'm³', quantity: 28650, material: 15320.60, machinery: 842.36, source: 'GB/T 51366' },
+  { id: 'C-03', category: '土方工程', item: '基坑开挖与回填', unit: 'm³', quantity: 76320, material: 6842.30, machinery: 1265.40, source: '施工定额' },
+  { id: 'C-04', category: '防水工程', item: '结构防水与止水', unit: 'm²', quantity: 18960, material: 4215.60, machinery: 362.80, source: 'CLCD 2023' },
+  { id: 'C-05', category: '装饰装修', item: '站厅站台装饰', unit: 'm²', quantity: 16579.34, material: 5220.45, machinery: 428.60, source: 'Ecoinvent 3.3' },
+  { id: 'C-06', category: '机电预留', item: '机电预留预埋', unit: '项', quantity: 1, material: 3786.50, machinery: 645.89, source: '工程清单' },
+].map(row => ({ ...row, total: row.material + row.machinery }))
+
+export const factorRows = [
+  { name: '区域电网 CO₂ 排放因子', value: '0.742', unit: 'kgCO₂/kWh', year: '2020', source: '生态环境部区域电网因子', quality: 'A' },
+  { name: '普通硅酸盐水泥', value: '0.735', unit: 'kgCO₂e/kg', year: '2023', source: 'CLCD', quality: 'A' },
+  { name: '热轧带肋钢筋', value: '2.340', unit: 'kgCO₂e/kg', year: '2023', source: 'CLCD / Ecoinvent', quality: 'B' },
+  { name: '商品混凝土 C30', value: '0.286', unit: 'kgCO₂e/kg', year: '2023', source: 'GB/T 51366', quality: 'A' },
+  { name: '柴油（施工机械）', value: '3.095', unit: 'kgCO₂e/L', year: '2022', source: 'IPCC AR5', quality: 'A' },
+]
+
+export const technologies = [
+  { id: 'geothermal', name: '浅层地热能利用', short: '浅层地热', category: '车站能源', rate: 7, reduction: 181.40, investment: 420, saving: 36.8, description: '利用地埋管换热系统替代部分传统冷热源，降低车站空调全年能耗。', color: '#159a83' },
+  { id: 'plant', name: '高效制冷机房', short: '高效机房', category: '通风空调', rate: 10, reduction: 259.10, investment: 680, saving: 58.4, description: '通过主机群控、水泵变频与输配系统优化，提升制冷站综合能效。', color: '#4c88a5' },
+  { id: 'traction', name: '列车牵引节能', short: '牵引节能', category: '列车运行', rate: 15, reduction: 205.56, investment: 350, saving: 49.3, description: '优化速度曲线与停站时分，减少区间牵引能耗并兼顾服务质量。', color: '#d6a14a' },
+  { id: 'regen', name: '再生制动能量回收', short: '再生制动', category: '列车运行', rate: 12, reduction: 126.80, investment: 510, saving: 31.6, description: '配置能馈装置并协调相邻列车运行，提升制动能量回馈利用率。', color: '#7a91ba' },
+  { id: 'lighting', name: '智能照明控制', short: '智能照明', category: '车站动力', rate: 18, reduction: 94.60, investment: 180, saving: 24.1, description: '基于客流密度、列车到发与天然采光分区调节照明功率。', color: '#72c7a8' },
+]
+
+export const historyData = {
+  years: [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023],
+  emissions: [17.59, 21.10, 25.83, 26.46, 30.87, 34.56, 42.69, 49.66, 51.75],
+  efficiency: [3.43, 3.09, 2.74, 3.02, 2.97, 2.12, 2.28, 1.59, 2.17],
+  gdpIndex: [100, 108.4, 118.2, 127.6, 137.5, 140.8, 153.7, 166.2, 181.5],
+  gridFactor: [0.742, 0.712, 0.685, 0.655, 0.624, 0.581, 0.556, 0.528, 0.503],
+}
+
+export const regionalFactors = [
+  { name: '华北', value: 0.6361 },
+  { name: '东北', value: 0.5122 },
+  { name: '华东', value: 0.5500 },
+  { name: '华中', value: 0.5271 },
+  { name: '西北', value: 0.5543 },
+  { name: '南方', value: 0.4042 },
+  { name: '西南', value: 0.2472 },
+]
+
+export const stationRanking = [
+  { name: '两路口', value: 0.128 },
+  { name: '牛角沱', value: 0.142 },
+  { name: '观音桥', value: 0.153 },
+  { name: '红旗河沟', value: 0.168 },
+  { name: '重庆北站', value: 0.184 },
+  { name: '江北机场', value: 0.197 },
+]
+
+export const scenarioComparison = [
+  { id: 'A', name: '基准情景', total: 182091.84, annual: 0, cost: 0, reduction: 0, operation: 71.15, description: '维持既有设备与运行方案' },
+  { id: 'B', name: '协同减排情景', total: 149788.84, annual: 646.06, cost: 1450, reduction: 17.74, operation: 64.56, description: '浅层地热 + 高效机房 + 牵引节能' },
+  { id: 'C', name: '深度低碳情景', total: 136548.60, annual: 867.06, cost: 1960, reduction: 25.01, operation: 61.42, description: '协同方案叠加再生制动与智能照明' },
+]
+
+export const reportSections = [
+  { id: 'boundary', name: '核算边界与方法学', detail: 'LCA 五阶段、50 年运营期、数据来源与不确定度' },
+  { id: 'inventory', name: '活动数据与因子清单', detail: '工程量、能耗、材料与区域电网排放因子' },
+  { id: 'lifecycle', name: '全生命周期核算结果', detail: '阶段构成、单位强度与文献案例对标' },
+  { id: 'scenario', name: '减排情景与技术经济性', detail: '技术组合、年减碳量、投资与回收期' },
+  { id: 'optimization', name: '列车运行优化建议', detail: '发车间隔、目标权重与敏感性分析' },
+]
+
+export const formatNumber = (value, digits = 2) => Number(value).toLocaleString('zh-CN', {
+  minimumFractionDigits: digits,
+  maximumFractionDigits: digits,
+})

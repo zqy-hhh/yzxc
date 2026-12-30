@@ -1,1 +1,26 @@
-ewogICJuYW1lIjogInJhaWwtY2FyYm9uLXBsYXRmb3JtIiwKICAicHJpdmF0ZSI6IHRydWUsCiAgInZlcnNpb24iOiAiMC4wLjAiLAogICJ0eXBlIjogIm1vZHVsZSIsCiAgInNjcmlwdHMiOiB7CiAgICAiZGV2IjogInZpdGUiLAogICAgImJ1aWxkIjogInZpdGUgYnVpbGQiLAogICAgImxpbnQiOiAib3hsaW50IiwKICAgICJwcmV2aWV3IjogInZpdGUgcHJldmlldyIKICB9LAogICJkZXBlbmRlbmNpZXMiOiB7CiAgICAiZWNoYXJ0cyI6ICJeNi4xLjAiLAogICAgImx1Y2lkZS1yZWFjdCI6ICJeMS45Ni4wIiwKICAgICJyZWFjdCI6ICJeMTkuMy4xIiwKICAgICJyZWFjdC1kb20iOiAiXjE5LjMuMSIsCiAgICAieGxzeCI6ICJeMC4xOC41IgogIH0sCiAgImRldkRlcGVuZGVuY2llcyI6IHsKICAgICJAdHlwZXMvcmVhY3QiOiAiXjE5LjMuNCIsCiAgICAiQHR5cGVzL3JlYWN0LWRvbSI6ICJeMTkuMy4wIiwKICAgICJAdml0ZWpzL3BsdWdpbi1yZWFjdCI6ICJeNi4zLjEiLAogICAgIm94bGludCI6ICJeMS45OC4wIiwKICAgICJ2aXRlIjogIl44LjQuNSIKICB9Cn0K
+{
+  "name": "rail-carbon-platform",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "echarts": "^6.1.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.98.0",
+    "vite": "^8.4.5"
+  }
+}

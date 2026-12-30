@@ -1,1 +1,234 @@
-aW1wb3J0IHsgdXNlU3RhdGUgfSBmcm9tICdyZWFjdCcKaW1wb3J0IHsgQXJyb3dEb3duUmlnaHQsIEFycm93UmlnaHQsIEFycm93VXBSaWdodCwgRG93bmxvYWQsIEZpbGVTcHJlYWRzaGVldCwgR2xvYmUyLCBMZWFmLCBOZXR3b3JrLCBUcmVuZGluZ1VwIH0gZnJvbSAnbHVjaWRlLXJlYWN0JwppbXBvcnQgKiBhcyBYTFNYIGZyb20gJ3hsc3gnCmltcG9ydCBDaGFydCBmcm9tICcuLi9jb21wb25lbnRzL0NoYXJ0JwppbXBvcnQgeyBOb3RpY2UsIFBhZ2VIZWFkZXIsIFBhbmVsLCBTZWdtZW50ZWQsIFNlbGVjdEZpZWxkLCBTb3VyY2VOb3RlLCBTdGF0dXNQaWxsIH0gZnJvbSAnLi4vY29tcG9uZW50cy9VSScKaW1wb3J0IHsgQ09MT1JTLCBmb3JtYXROdW1iZXIsIGhpc3RvcnlEYXRhLCByZWdpb25hbEZhY3RvcnMsIHN0YXRpb25SYW5raW5nIH0gZnJvbSAnLi4vZGF0YScKCmZ1bmN0aW9uIHF1YWRyYXRpY1JlZ3Jlc3Npb24oeHMsIHlzKSB7CiAgY29uc3QgbiA9IHhzLmxlbmd0aAogIGlmIChuIDwgMykgewogICAgY29uc3Qgc2xvcGUgPSAoeXMuYXQoLTEpIC0geXNbMF0pIC8gKCh4cy5hdCgtMSkgLSB4c1swXSkgfHwgMSkKICAgIHJldHVybiBbeXNbMF0gLSBzbG9wZSAqIHhzWzBdLCBzbG9wZSwgMF0KICB9CiAgY29uc3Qgc3VtID0gcG93ZXIgPT4geHMucmVkdWNlKCh0b3RhbCwgdmFsdWUpID0+IHRvdGFsICsgTWF0aC5wb3codmFsdWUsIHBvd2VyKSwgMCkKICBjb25zdCBbc3gsIHN4Miwgc3gzLCBzeDRdID0gW3N1bSgxKSwgc3VtKDIpLCBzdW0oMyksIHN1bSg0KV0KICBjb25zdCBzeSA9IHlzLnJlZHVjZSgoYSwgYikgPT4gYSArIGIsIDApCiAgY29uc3Qgc3h5ID0geHMucmVkdWNlKCh0b3RhbCwgdmFsdWUsIGluZGV4KSA9PiB0b3RhbCArIHZhbHVlICogeXNbaW5kZXhdLCAwKQogIGNvbnN0IHN4MnkgPSB4cy5yZWR1Y2UoKHRvdGFsLCB2YWx1ZSwgaW5kZXgpID0+IHRvdGFsICsgdmFsdWUgKiB2YWx1ZSAqIHlzW2luZGV4XSwgMCkKICBjb25zdCBtYXRyaXggPSBbW24sIHN4LCBzeDIsIHN5XSwgW3N4LCBzeDIsIHN4Mywgc3h5XSwgW3N4Miwgc3gzLCBzeDQsIHN4MnldXQogIGZvciAobGV0IGkgPSAwOyBpIDwgMzsgaSsrKSB7CiAgICBjb25zdCBwaXZvdCA9IG1hdHJpeFtpXVtpXQogICAgZm9yIChsZXQgaiA9IGk7IGogPCA0OyBqKyspIG1hdHJpeFtpXVtqXSAvPSBwaXZvdAogICAgZm9yIChsZXQgayA9IDA7IGsgPCAzOyBrKyspIHsKICAgICAgaWYgKGsgPT09IGkpIGNvbnRpbnVlCiAgICAgIGNvbnN0IGZhY3RvciA9IG1hdHJpeFtrXVtpXQogICAgICBmb3IgKGxldCBqID0gaTsgaiA8IDQ7IGorKykgbWF0cml4W2tdW2pdIC09IGZhY3RvciAqIG1hdHJpeFtpXVtqXQogICAgfQogIH0KICByZXR1cm4gbWF0cml4Lm1hcChyb3cgPT4gcm93WzNdKQp9Cgpjb25zdCBjaXR5UHJvZmlsZXMgPSB7CiAg6YeN5bqGOiBbODIsIDc2LCA0OCwgODAsIDU4LCA4Nl0sCiAg5oiQ6YO9OiBbNjgsIDYyLCA2NSwgNTIsIDQ0LCA2M10sCiAg5LiK5rW3OiBbOTEsIDU0LCA3OCwgMzgsIDUyLCAzNV0sCiAg5YyX5LqsOiBbODYsIDQ4LCA4MiwgMzQsIDYxLCAyOF0sCn0KY29uc3QgcmVnaW9uQ29uZmlnID0gewogIOmHjeW6huW4gjogeyBzY2FsZTogMSwgZWZmaWNpZW5jeTogMSwgbm90ZTogJ+aWueahiOaJgOWIl+aWh+eMruW6j+WIlycgfSwKICDmiJDpg73luII6IHsgc2NhbGU6IDAuNzgsIGVmZmljaWVuY3k6IDEuMTYsIG5vdGU6ICfkuqTkupLmmKDlsITmvJTnpLonIH0sCiAg5LiK5rW35biCOiB7IHNjYWxlOiAyLjMsIGVmZmljaWVuY3k6IDEuMjgsIG5vdGU6ICfkuqTkupLmmKDlsITmvJTnpLonIH0sCn0KCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEhpc3RvcnkoeyBub3RpZnkgfSkgewogIGNvbnN0IFtyZWdpb24sIHNldFJlZ2lvbl0gPSB1c2VTdGF0ZSgn6YeN5bqG5biCJykKICBjb25zdCBbc3RhcnQsIHNldFN0YXJ0XSA9IHVzZVN0YXRlKDIwMTUpCiAgY29uc3QgW2VuZCwgc2V0RW5kXSA9IHVzZVN0YXRlKDIwMjMpCiAgY29uc3QgW21ldHJpYywgc2V0TWV0cmljXSA9IHVzZVN0YXRlKCfmjpLmlL7mgLvph48gKyDnorPmlYjnjocnKQogIGNvbnN0IFtzdHJ1Y3R1cmUsIHNldFN0cnVjdHVyZV0gPSB1c2VTdGF0ZSgn5Yy65Z+f55S1572R5Zug5a2QJykKICBjb25zdCBbY2l0aWVzLCBzZXRDaXRpZXNdID0gdXNlU3RhdGUoWyfph43luoYnLCAn5oiQ6YO9JywgJ+S4iua1tyddKQogIGNvbnN0IFtyYW5rTWV0cmljLCBzZXRSYW5rTWV0cmljXSA9IHVzZVN0YXRlKCfnorPlvLrluqYnKQogIGNvbnN0IHN0YXJ0SW5kZXggPSBoaXN0b3J5RGF0YS55ZWFycy5pbmRleE9mKHN0YXJ0KQogIGNvbnN0IGVuZEluZGV4ID0gaGlzdG9yeURhdGEueWVhcnMuaW5kZXhPZihlbmQpCiAgY29uc3QgeWVhcnMgPSBoaXN0b3J5RGF0YS55ZWFycy5zbGljZShzdGFydEluZGV4LCBlbmRJbmRleCArIDEpCiAgY29uc3QgY29uZmlnID0gcmVnaW9uQ29uZmlnW3JlZ2lvbl0KICBjb25zdCBlbWlzc2lvbnMgPSBoaXN0b3J5RGF0YS5lbWlzc2lvbnMuc2xpY2Uoc3RhcnRJbmRleCwgZW5kSW5kZXggKyAxKS5tYXAodmFsdWUgPT4gdmFsdWUgKiBjb25maWcuc2NhbGUpCiAgY29uc3QgZWZmaWNpZW5jeSA9IGhpc3RvcnlEYXRhLmVmZmljaWVuY3kuc2xpY2Uoc3RhcnRJbmRleCwgZW5kSW5kZXggKyAxKS5tYXAodmFsdWUgPT4gdmFsdWUgKiBjb25maWcuZWZmaWNpZW5jeSkKICBjb25zdCBnZHAgPSBoaXN0b3J5RGF0YS5nZHBJbmRleC5zbGljZShzdGFydEluZGV4LCBlbmRJbmRleCArIDEpCiAgY29uc3QgZ3JpZCA9IGhpc3RvcnlEYXRhLmdyaWRGYWN0b3Iuc2xpY2Uoc3RhcnRJbmRleCwgZW5kSW5kZXggKyAxKQogIGNvbnN0IGludGVydmFscyA9IE1hdGgubWF4KDEsIGVuZEluZGV4IC0gc3RhcnRJbmRleCkKICBjb25zdCBlbWlzc2lvbkNhZ3IgPSAoTWF0aC5wb3coZW1pc3Npb25zLmF0KC0xKSAvIGVtaXNzaW9uc1swXSwgMSAvIGludGVydmFscykgLSAxKSAqIDEwMAogIGNvbnN0IGdkcENhZ3IgPSAoTWF0aC5wb3coZ2RwLmF0KC0xKSAvIGdkcFswXSwgMSAvIGludGVydmFscykgLSAxKSAqIDEwMAogIGNvbnN0IGVsYXN0aWNpdHkgPSBlbWlzc2lvbkNhZ3IgLyBnZHBDYWdyCiAgY29uc3QgZW1pc3Npb25DaGFuZ2UgPSAoZW1pc3Npb25zLmF0KC0xKSAvIGVtaXNzaW9uc1swXSAtIDEpICogMTAwCiAgY29uc3QgZWZmaWNpZW5jeUNoYW5nZSA9IChlZmZpY2llbmN5LmF0KC0xKSAvIGVmZmljaWVuY3lbMF0gLSAxKSAqIDEwMAogIGNvbnN0IHRhcGlvVHlwZSA9IGdkcENhZ3IgPiAwICYmIGVtaXNzaW9uQ2FnciA8IDAgPyAn5by66ISx6ZKpJyA6IGVsYXN0aWNpdHkgPCAwLjggPyAn5byx6ISx6ZKpJyA6IGVsYXN0aWNpdHkgPD0gMS4yID8gJ+WinumVv+i/nuaOpScgOiAn5omp5byg5oCn6LSf6ISx6ZKpJwoKICBjb25zdCB0cmVuZFNlcmllcyA9IG1ldHJpYyA9PT0gJ+aOkuaUvuaAu+mHjyArIOeis+aViOeOhycgPyBbCiAgICB7IG5hbWU6ICfnorPmjpLmlL7ph48nLCB0eXBlOiAnbGluZScsIHNtb290aDogdHJ1ZSwgZGF0YTogZW1pc3Npb25zLCBzeW1ib2xTaXplOiA3LCBsaW5lU3R5bGU6IHsgd2lkdGg6IDMgfSwgYXJlYVN0eWxlOiB7IGNvbG9yOiAncmdiYSg3NiwxMzYsMTY1LC4wOCknIH0gfSwKICAgIHsgbmFtZTogJ+eis+aViOeOhycsIHR5cGU6ICdsaW5lJywgeUF4aXNJbmRleDogMSwgc21vb3RoOiB0cnVlLCBkYXRhOiBlZmZpY2llbmN5LCBzeW1ib2xTaXplOiA3LCBsaW5lU3R5bGU6IHsgd2lkdGg6IDMgfSB9LAogIF0gOiBtZXRyaWMgPT09ICfnorPlvLrluqYnID8gWwogICAgeyBuYW1lOiAn56Kz5by65bqm77yI5o6S5pS+IC8gR0RQIOaMh+aVsO+8iScsIHR5cGU6ICdsaW5lJywgc21vb3RoOiB0cnVlLCBkYXRhOiBlbWlzc2lvbnMubWFwKCh2YWx1ZSwgaW5kZXgpID0+IHZhbHVlIC8gZ2RwW2luZGV4XSAqIDEwMCksIHN5bWJvbFNpemU6IDcsIGxpbmVTdHlsZTogeyB3aWR0aDogMyB9LCBhcmVhU3R5bGU6IHsgY29sb3I6ICdyZ2JhKDIxLDE1NCwxMzEsLjA4KScgfSB9LAogIF0gOiBbCiAgICB7IG5hbWU6ICfnorPmjpLmlL7ph48nLCB0eXBlOiAnbGluZScsIHNtb290aDogdHJ1ZSwgZGF0YTogZW1pc3Npb25zLCBzeW1ib2xTaXplOiA3LCBsaW5lU3R5bGU6IHsgd2lkdGg6IDMgfSB9LAogICAgeyBuYW1lOiAn5Yy65Z+f55S1572R5Zug5a2QJywgdHlwZTogJ2xpbmUnLCB5QXhpc0luZGV4OiAxLCBzbW9vdGg6IHRydWUsIGRhdGE6IGdyaWQsIHN5bWJvbFNpemU6IDcsIGxpbmVTdHlsZTogeyB3aWR0aDogMywgdHlwZTogJ2Rhc2hlZCcgfSB9LAogIF0KICBjb25zdCB0cmVuZE9wdGlvbiA9IHsKICAgIGNvbG9yOiBtZXRyaWMgPT09ICfmjpLmlL7mgLvph48gKyDnorPmlYjnjocnID8gW0NPTE9SUy5ibHVlLCBDT0xPUlMuZ3JlZW5dIDogW0NPTE9SUy5ncmVlbiwgQ09MT1JTLmFtYmVyXSwKICAgIHRvb2x0aXA6IHsgdHJpZ2dlcjogJ2F4aXMnIH0sCiAgICBsZWdlbmQ6IHsgcmlnaHQ6IDAsIHRvcDogMCwgdGV4dFN0eWxlOiB7IGNvbG9yOiAnIzZmN2Y4NicsIGZvbnRTaXplOiAxMSB9IH0sCiAgICBncmlkOiB7IGxlZnQ6IDU2LCByaWdodDogNTgsIHRvcDogNDQsIGJvdHRvbTogMzIgfSwKICAgIHhBeGlzOiB7IHR5cGU6ICdjYXRlZ29yeScsIGRhdGE6IHllYXJzLCBib3VuZGFyeUdhcDogZmFsc2UsIGF4aXNUaWNrOiB7IHNob3c6IGZhbHNlIH0sIGF4aXNMaW5lOiB7IGxpbmVTdHlsZTogeyBjb2xvcjogJyNkY2U1ZTYnIH0gfSwgYXhpc0xhYmVsOiB7IGNvbG9yOiAnIzdiOGE5MCcgfSB9LAogICAgeUF4aXM6IFt7IHR5cGU6ICd2YWx1ZScsIG5hbWU6IG1ldHJpYyA9PT0gJ+eis+W8uuW6picgPyAn5oyH5pWw5YyW56Kz5by65bqmJyA6ICfnorPmjpLmlL7ph48gLyDkuId0JywgYXhpc0xhYmVsOiB7IGNvbG9yOiAnIzgxOTA5NicgfSwgc3BsaXRMaW5lOiB7IGxpbmVTdHlsZTogeyBjb2xvcjogJyNlZGYxZjInLCB0eXBlOiAnZGFzaGVkJyB9IH0gfSwgeyB0eXBlOiAndmFsdWUnLCBuYW1lOiBtZXRyaWMgPT09ICfnlLXnvZHlm6DlrZDlr7nnhacnID8gJ2tnQ0/igoIva1doJyA6ICfkuIfkurrmrKEvdCcsIHNob3c6IG1ldHJpYyAhPT0gJ+eis+W8uuW6picsIG1pbjogMCwgYXhpc0xhYmVsOiB7IGNvbG9yOiAnIzgxOTA5NicgfSwgc3BsaXRMaW5lOiB7IHNob3c6IGZhbHNlIH0gfV0sCiAgICBzZXJpZXM6IHRyZW5kU2VyaWVzLAogIH0KCiAgY29uc3QgW2JldGEwLCBiZXRhMSwgYmV0YTJdID0gcXVhZHJhdGljUmVncmVzc2lvbihnZHAsIGVtaXNzaW9ucykKICBjb25zdCBtaW5HZHAgPSBNYXRoLm1pbiguLi5nZHApCiAgY29uc3QgbWF4R2RwID0gTWF0aC5tYXgoLi4uZ2RwKQogIGNvbnN0IGZpdFBvaW50cyA9IEFycmF5LmZyb20oeyBsZW5ndGg6IDQwIH0sIChfLCBpbmRleCkgPT4gewogICAgY29uc3QgeCA9IG1pbkdkcCArIChtYXhHZHAgLSBtaW5HZHApICogaW5kZXggLyAzOQogICAgcmV0dXJuIFt4LCBiZXRhMCArIGJldGExICogeCArIGJldGEyICogeCAqIHhdCiAgfSkKICBjb25zdCBla2NPcHRpb24gPSB7CiAgICBjb2xvcjogW0NPTE9SUy5ibHVlLCBDT0xPUlMuZ3JlZW5dLAogICAgdG9vbHRpcDogeyB0cmlnZ2VyOiAnaXRlbScsIGZvcm1hdHRlcjogcGFyYW1zID0+IHBhcmFtcy5zZXJpZXNUeXBlID09PSAnc2NhdHRlcicgPyBgJHtwYXJhbXMuZGF0YVsyXX0g5bm0PGJyLz5HRFAg5oyH5pWw77yaJHtmb3JtYXROdW1iZXIocGFyYW1zLmRhdGFbMF0sIDEpfTxici8+56Kz5o6S5pS+77yaJHtmb3JtYXROdW1iZXIocGFyYW1zLmRhdGFbMV0pfSDkuId0YCA6IGDmi5/lkIjlgLzvvJoke2Zvcm1hdE51bWJlcihwYXJhbXMuZGF0YVsxXSl9IOS4h3RgIH0sCiAgICBsZWdlbmQ6IHsgcmlnaHQ6IDAsIHRvcDogMCwgdGV4dFN0eWxlOiB7IGZvbnRTaXplOiAxMSwgY29sb3I6ICcjNmY3Zjg2JyB9IH0sCiAgICBncmlkOiB7IGxlZnQ6IDU1LCByaWdodDogMjIsIHRvcDogNDMsIGJvdHRvbTogNDQgfSwKICAgIHhBeGlzOiB7IHR5cGU6ICd2YWx1ZScsIG5hbWU6ICdHRFAg5oyH5pWw77yIMjAxNT0xMDDvvIknLCBtaW46IG1pbkdkcCAtIDQsIG1heDogbWF4R2RwICsgNCwgYXhpc0xhYmVsOiB7IGNvbG9yOiAnIzgxOTA5NicgfSwgc3BsaXRMaW5lOiB7IGxpbmVTdHlsZTogeyBjb2xvcjogJyNlZGYxZjInLCB0eXBlOiAnZGFzaGVkJyB9IH0gfSwKICAgIHlBeGlzOiB7IHR5cGU6ICd2YWx1ZScsIG5hbWU6ICfnorPmjpLmlL4gLyDkuId0JywgYXhpc0xhYmVsOiB7IGNvbG9yOiAnIzgxOTA5NicgfSwgc3BsaXRMaW5lOiB7IGxpbmVTdHlsZTogeyBjb2xvcjogJyNlZGYxZjInLCB0eXBlOiAnZGFzaGVkJyB9IH0gfSwKICAgIHNlcmllczogW3sgbmFtZTogJ+W5tOW6puingua1i+WAvCcsIHR5cGU6ICdzY2F0dGVyJywgc3ltYm9sU2l6ZTogMTAsIGRhdGE6IGdkcC5tYXAoKHZhbHVlLCBpbmRleCkgPT4gW3ZhbHVlLCBlbWlzc2lvbnNbaW5kZXhdLCB5ZWFyc1tpbmRleF1dKSB9LCB7IG5hbWU6ICfkuozmrKHlpJrpobnlvI/mi5/lkIgnLCB0eXBlOiAnbGluZScsIHNtb290aDogdHJ1ZSwgc2hvd1N5bWJvbDogZmFsc2UsIGRhdGE6IGZpdFBvaW50cywgbGluZVN0eWxlOiB7IHdpZHRoOiAzIH0gfV0sCiAgfQoKICBjb25zdCB0YXBpb1BvaW50cyA9IHllYXJzLnNsaWNlKDEpLm1hcCgoeWVhciwgaW5kZXgpID0+IHsKICAgIGNvbnN0IGFjdHVhbEluZGV4ID0gaW5kZXggKyAxCiAgICBjb25zdCBnZHBHcm93dGggPSAoZ2RwW2FjdHVhbEluZGV4XSAvIGdkcFthY3R1YWxJbmRleCAtIDFdIC0gMSkgKiAxMDAKICAgIGNvbnN0IGNhcmJvbkdyb3d0aCA9IChlbWlzc2lvbnNbYWN0dWFsSW5kZXhdIC8gZW1pc3Npb25zW2FjdHVhbEluZGV4IC0gMV0gLSAxKSAqIDEwMAogICAgY29uc3QgZSA9IGNhcmJvbkdyb3d0aCAvIGdkcEdyb3d0aAogICAgY29uc3QgY29sb3IgPSBjYXJib25Hcm93dGggPCAwICYmIGdkcEdyb3d0aCA+IDAgPyBDT0xPUlMuZ3JlZW4gOiBlIDwgMC44ID8gQ09MT1JTLmdyZWVuTGlnaHQgOiBlIDw9IDEuMiA/IENPTE9SUy5hbWJlciA6IENPTE9SUy5yZWQKICAgIHJldHVybiB7IHZhbHVlOiBbZ2RwR3Jvd3RoLCBjYXJib25Hcm93dGgsIHllYXIsIGVdLCBpdGVtU3R5bGU6IHsgY29sb3IgfSB9CiAgfSkKICBjb25zdCB0YXBpb09wdGlvbiA9IHsKICAgIHRvb2x0aXA6IHsgdHJpZ2dlcjogJ2l0ZW0nLCBmb3JtYXR0ZXI6IHBhcmFtcyA9PiBgJHtwYXJhbXMudmFsdWVbMl19IOW5tDxici8+R0RQIOWinumAn++8miR7Zm9ybWF0TnVtYmVyKHBhcmFtcy52YWx1ZVswXSl9JTxici8+56Kz5o6S5aKe6YCf77yaJHtmb3JtYXROdW1iZXIocGFyYW1zLnZhbHVlWzFdKX0lPGJyLz5UYXBpbyDlvLnmgKfvvJoke2Zvcm1hdE51bWJlcihwYXJhbXMudmFsdWVbM10pfWAgfSwKICAgIGdyaWQ6IHsgbGVmdDogNTUsIHJpZ2h0OiAyNCwgdG9wOiAyNSwgYm90dG9tOiA0NiB9LAogICAgeEF4aXM6IHsgdHlwZTogJ3ZhbHVlJywgbmFtZTogJ0dEUCDlop7pgJ8gZ0dEUCAvICUnLCBheGlzTGFiZWw6IHsgY29sb3I6ICcjODE5MDk2JyB9LCBzcGxpdExpbmU6IHsgbGluZVN0eWxlOiB7IGNvbG9yOiAnI2VkZjFmMicsIHR5cGU6ICdkYXNoZWQnIH0gfSB9LAogICAgeUF4aXM6IHsgdHlwZTogJ3ZhbHVlJywgbmFtZTogJ+eis+aOkuWinumAnyBnQyAvICUnLCBheGlzTGFiZWw6IHsgY29sb3I6ICcjODE5MDk2JyB9LCBzcGxpdExpbmU6IHsgbGluZVN0eWxlOiB7IGNvbG9yOiAnI2VkZjFmMicsIHR5cGU6ICdkYXNoZWQnIH0gfSB9LAogICAgc2VyaWVzOiBbeyB0eXBlOiAnc2NhdHRlcicsIHN5bWJvbFNpemU6IDE0LCBkYXRhOiB0YXBpb1BvaW50cywgbGFiZWw6IHsgc2hvdzogdHJ1ZSwgcG9zaXRpb246ICd0b3AnLCBmb3JtYXR0ZXI6IHBhcmFtcyA9PiBwYXJhbXMudmFsdWVbMl0sIGZvbnRTaXplOiA5LCBjb2xvcjogJyM2YzdjODMnIH0sIG1hcmtMaW5lOiB7IHNpbGVudDogdHJ1ZSwgc3ltYm9sOiAnbm9uZScsIGxpbmVTdHlsZTogeyBjb2xvcjogJyM5ZWFjYjEnLCB0eXBlOiAnc29saWQnIH0sIGxhYmVsOiB7IHNob3c6IGZhbHNlIH0sIGRhdGE6IFt7IHhBeGlzOiAwIH0sIHsgeUF4aXM6IDAgfV0gfSwgbWFya0FyZWE6IHsgc2lsZW50OiB0cnVlLCBpdGVtU3R5bGU6IHsgY29sb3I6ICdyZ2JhKDIxLDE1NCwxMzEsLjAzNSknIH0sIGRhdGE6IFtbeyB4QXhpczogMCwgeUF4aXM6IC0yMCB9LCB7IHhBeGlzOiAyMCwgeUF4aXM6IDAgfV1dIH0gfV0sCiAgfQoKICBjb25zdCBzdHJ1Y3R1cmVEYXRhID0gc3RydWN0dXJlID09PSAn5Yy65Z+f55S1572R5Zug5a2QJyA/IHJlZ2lvbmFsRmFjdG9ycyA6IHN0cnVjdHVyZSA9PT0gJ+i/kOiQpeiDveiAl+e7k+aehCcgPyBbeyBuYW1lOiAn54m15byV6IO96ICXJywgdmFsdWU6IDQwIH0sIHsgbmFtZTogJ+WKqOWKm+iuvuWkhycsIHZhbHVlOiA1MyB9LCB7IG5hbWU6ICfnhafmmI7ns7vnu58nLCB2YWx1ZTogNyB9XSA6IHJlZ2lvbmFsRmFjdG9ycy5tYXAoKGl0ZW0sIGluZGV4KSA9PiAoeyBuYW1lOiBpdGVtLm5hbWUsIHZhbHVlOiBbMjIsIDgsIDI0LCAxMywgMTAsIDEyLCAxMV1baW5kZXhdIH0pKQogIGNvbnN0IHN0cnVjdHVyZU9wdGlvbiA9IHsKICAgIGNvbG9yOiBbQ09MT1JTLm5hdnksIENPTE9SUy5ibHVlLCBDT0xPUlMuZ3JlZW4sIENPTE9SUy5ncmVlbkxpZ2h0LCBDT0xPUlMuYW1iZXIsICcjOGM5ZWI3JywgJyNhNGIyYjcnXSwKICAgIHRvb2x0aXA6IHsgdHJpZ2dlcjogJ2l0ZW0nLCBmb3JtYXR0ZXI6IHBhcmFtcyA9PiBgJHtwYXJhbXMubmFtZX08YnIvPiR7cGFyYW1zLnZhbHVlfSR7c3RydWN0dXJlID09PSAn5Yy65Z+f55S1572R5Zug5a2QJyA/ICcga2dDT+KCgi9rV2gnIDogJyUnfSDCtyAke3BhcmFtcy5wZXJjZW50fSVgIH0sCiAgICBsZWdlbmQ6IHsgb3JpZW50OiAndmVydGljYWwnLCByaWdodDogMCwgdG9wOiAnY2VudGVyJywgaWNvbjogJ2NpcmNsZScsIGl0ZW1XaWR0aDogOCwgaXRlbUhlaWdodDogOCwgdGV4dFN0eWxlOiB7IGNvbG9yOiAnIzY0NzY3ZScsIGZvbnRTaXplOiAxMCB9IH0sCiAgICBzZXJpZXM6IFt7IHR5cGU6ICdwaWUnLCByYWRpdXM6IFsnNDglJywgJzcyJSddLCBjZW50ZXI6IFsnMzUlJywgJzUwJSddLCBpdGVtU3R5bGU6IHsgYm9yZGVyQ29sb3I6ICcjZmZmJywgYm9yZGVyV2lkdGg6IDMsIGJvcmRlclJhZGl1czogMyB9LCBsYWJlbDogeyBzaG93OiBmYWxzZSB9LCBkYXRhOiBzdHJ1Y3R1cmVEYXRhIH1dLAogIH0KCiAgY29uc3QgcmFkYXJPcHRpb24gPSB7CiAgICBjb2xvcjogW0NPTE9SUy5ncmVlbiwgQ09MT1JTLmJsdWUsIENPTE9SUy5hbWJlciwgJyM4YzllYjcnXSwKICAgIHRvb2x0aXA6IHsgdHJpZ2dlcjogJ2l0ZW0nIH0sCiAgICBsZWdlbmQ6IHsgYm90dG9tOiAwLCBsZWZ0OiAnY2VudGVyJywgaWNvbjogJ2NpcmNsZScsIGl0ZW1XaWR0aDogOCwgaXRlbUhlaWdodDogOCwgdGV4dFN0eWxlOiB7IGNvbG9yOiAnIzY0NzY3ZScsIGZvbnRTaXplOiAxMCB9IH0sCiAgICByYWRhcjogeyBjZW50ZXI6IFsnNTAlJywgJzQ2JSddLCByYWRpdXM6ICc2NSUnLCBzcGxpdE51bWJlcjogNCwgaW5kaWNhdG9yOiBbJ+aOkuaUvuaAu+mHjycsICfnorPlvLrluqYnLCAn56Kz5pWI546HJywgJ+iEsemSqeihqOeOsCcsICfnlLXnvZHlm6DlrZAnLCAn5rCU5YCZ6LSf5ouFJ10ubWFwKG5hbWUgPT4gKHsgbmFtZSwgbWF4OiAxMDAgfSkpLCBheGlzTmFtZTogeyBjb2xvcjogJyM1ZjcyN2EnLCBmb250U2l6ZTogMTAgfSwgc3BsaXRBcmVhOiB7IGFyZWFTdHlsZTogeyBjb2xvcjogWycjZmJmY2ZjJywgJyNmNGY3ZjcnXSB9IH0sIGF4aXNMaW5lOiB7IGxpbmVTdHlsZTogeyBjb2xvcjogJyNkY2U1ZTYnIH0gfSwgc3BsaXRMaW5lOiB7IGxpbmVTdHlsZTogeyBjb2xvcjogJyNkY2U1ZTYnIH0gfSB9LAogICAgc2VyaWVzOiBbeyB0eXBlOiAncmFkYXInLCBzeW1ib2xTaXplOiA1LCBkYXRhOiBjaXRpZXMubWFwKGNpdHkgPT4gKHsgbmFtZTogY2l0eSwgdmFsdWU6IGNpdHlQcm9maWxlc1tjaXR5XSwgYXJlYVN0eWxlOiB7IG9wYWNpdHk6IDAuMDggfSwgbGluZVN0eWxlOiB7IHdpZHRoOiAyIH0gfSkpIH1dLAogIH0KCiAgY29uc3QgcmFua0RhdGEgPSBzdGF0aW9uUmFua2luZy5tYXAoKGl0ZW0sIGluZGV4KSA9PiAoeyBuYW1lOiBpdGVtLm5hbWUsIHZhbHVlOiByYW5rTWV0cmljID09PSAn56Kz5by65bqmJyA/IGl0ZW0udmFsdWUgOiByYW5rTWV0cmljID09PSAn5o6S5pS+5oC76YePJyA/IFsxLjgyLCAyLjE1LCAyLjY4LCAzLjE0LCAzLjg2LCA0LjIyXVtpbmRleF0gOiBbMi44MiwgMi42NCwgMi40OCwgMi4yMSwgMS45NiwgMS43NF1baW5kZXhdIH0pKS5zb3J0KChhLCBiKSA9PiByYW5rTWV0cmljID09PSAn56Kz5pWI546HJyA/IGIudmFsdWUgLSBhLnZhbHVlIDogYS52YWx1ZSAtIGIudmFsdWUpCiAgY29uc3QgcmFua1VuaXQgPSByYW5rTWV0cmljID09PSAn56Kz5by65bqmJyA/ICd0Q0/igoJlLyjkuIfkurrCt2ttKScgOiByYW5rTWV0cmljID09PSAn5o6S5pS+5oC76YePJyA/ICfkuId0Q0/igoJlJyA6ICfkuIfkurrmrKEvdCcKICBjb25zdCByYW5rT3B0aW9uID0gewogICAgdG9vbHRpcDogeyB0cmlnZ2VyOiAnYXhpcycsIGF4aXNQb2ludGVyOiB7IHR5cGU6ICdzaGFkb3cnIH0sIGZvcm1hdHRlcjogcGFyYW1zID0+IGAke3BhcmFtc1swXS5uYW1lfTxici8+JHtwYXJhbXNbMF0udmFsdWV9ICR7cmFua1VuaXR9YCB9LAogICAgZ3JpZDogeyBsZWZ0OiA3OCwgcmlnaHQ6IDQ1LCB0b3A6IDE1LCBib3R0b206IDM4IH0sCiAgICB4QXhpczogeyB0eXBlOiAndmFsdWUnLCBuYW1lOiByYW5rVW5pdCwgYXhpc0xhYmVsOiB7IGNvbG9yOiAnIzgxOTA5NicgfSwgc3BsaXRMaW5lOiB7IGxpbmVTdHlsZTogeyBjb2xvcjogJyNlZGYxZjInLCB0eXBlOiAnZGFzaGVkJyB9IH0gfSwKICAgIHlBeGlzOiB7IHR5cGU6ICdjYXRlZ29yeScsIGRhdGE6IHJhbmtEYXRhLm1hcChpdGVtID0+IGl0ZW0ubmFtZSksIGF4aXNUaWNrOiB7IHNob3c6IGZhbHNlIH0sIGF4aXNMaW5lOiB7IHNob3c6IGZhbHNlIH0sIGF4aXNMYWJlbDogeyBjb2xvcjogJyM0YjVmNjcnIH0gfSwKICAgIHNlcmllczogW3sgdHlwZTogJ2JhcicsIGJhcldpZHRoOiAxNSwgZGF0YTogcmFua0RhdGEubWFwKGl0ZW0gPT4gKHsgdmFsdWU6IGl0ZW0udmFsdWUsIGl0ZW1TdHlsZTogeyBjb2xvcjogcmFua01ldHJpYyA9PT0gJ+eis+W8uuW6picgJiYgaXRlbS52YWx1ZSA+IDAuMTYgPyBDT0xPUlMucmVkIDogQ09MT1JTLmdyZWVuLCBib3JkZXJSYWRpdXM6IFswLCAzLCAzLCAwXSB9IH0pKSwgbGFiZWw6IHsgc2hvdzogdHJ1ZSwgcG9zaXRpb246ICdyaWdodCcsIGNvbG9yOiAnIzVmNzI3YScsIGZvbnRTaXplOiAxMCB9LCBtYXJrTGluZTogcmFua01ldHJpYyA9PT0gJ+eis+W8uuW6picgPyB7IHNpbGVudDogdHJ1ZSwgc3ltYm9sOiAnbm9uZScsIGRhdGE6IFt7IHhBeGlzOiAwLjE2LCBuYW1lOiAn5Z+65YeGJyB9XSwgbGluZVN0eWxlOiB7IGNvbG9yOiBDT0xPUlMuYW1iZXIsIHR5cGU6ICdkYXNoZWQnIH0sIGxhYmVsOiB7IGZvcm1hdHRlcjogJ+WfuuWHhiAwLjE2JywgY29sb3I6ICcjOWI3NzM5JywgZm9udFNpemU6IDEwIH0gfSA6IHVuZGVmaW5lZCB9XSwKICB9CgogIGNvbnN0IGxtZGlPcHRpb24gPSB7CiAgICB0b29sdGlwOiB7IHRyaWdnZXI6ICdheGlzJywgYXhpc1BvaW50ZXI6IHsgdHlwZTogJ3NoYWRvdycgfSwgZm9ybWF0dGVyOiBwYXJhbXMgPT4geyBjb25zdCBpbmRleCA9IHBhcmFtc1swXS5kYXRhSW5kZXg7IHJldHVybiBgJHtwYXJhbXNbMF0ubmFtZX08YnIvPui0oeeMru+8miR7WzQyLjYsIDguMywgLTEyLjcsIC00LjA0LCAzNC4xNl1baW5kZXhdfSDkuId0Q0/igoJlYCB9IH0sCiAgICBncmlkOiB7IGxlZnQ6IDQ4LCByaWdodDogMTgsIHRvcDogMjAsIGJvdHRvbTogMzUgfSwKICAgIHhBeGlzOiB7IHR5cGU6ICdjYXRlZ29yeScsIGRhdGE6IFsn57uP5rWO6KeE5qihJywgJ+i/kOi+k+e7k+aehCcsICfog73mupDlvLrluqYnLCAn6IO95rqQ57uT5p6EJywgJ+e0r+iuoeWPmOWMliddLCBheGlzVGljazogeyBzaG93OiBmYWxzZSB9LCBheGlzTGFiZWw6IHsgY29sb3I6ICcjNjY3NzdlJywgZm9udFNpemU6IDEwIH0gfSwKICAgIHlBeGlzOiB7IHR5cGU6ICd2YWx1ZScsIG5hbWU6ICfOlEMgLyDkuId0JywgYXhpc0xhYmVsOiB7IGNvbG9yOiAnIzgxOTA5NicgfSwgc3BsaXRMaW5lOiB7IGxpbmVTdHlsZTogeyBjb2xvcjogJyNlZGYxZjInLCB0eXBlOiAnZGFzaGVkJyB9IH0gfSwKICAgIHNlcmllczogW3sgdHlwZTogJ2JhcicsIHN0YWNrOiAnbG1kaScsIGl0ZW1TdHlsZTogeyBjb2xvcjogJ3RyYW5zcGFyZW50JyB9LCBkYXRhOiBbMCwgNDIuNiwgMzguMiwgMzQuMTYsIDBdLCBzaWxlbnQ6IHRydWUgfSwgeyB0eXBlOiAnYmFyJywgc3RhY2s6ICdsbWRpJywgYmFyTWF4V2lkdGg6IDQwLCBkYXRhOiBbNDIuNiwgOC4zLCAxMi43LCA0LjA0LCAzNC4xNl0ubWFwKCh2YWx1ZSwgaW5kZXgpID0+ICh7IHZhbHVlLCBpdGVtU3R5bGU6IHsgY29sb3I6IGluZGV4ID09PSA0ID8gQ09MT1JTLm5hdnkgOiBpbmRleCA+IDEgPyBDT0xPUlMuZ3JlZW4gOiBDT0xPUlMuYmx1ZSwgYm9yZGVyUmFkaXVzOiBbMywgMywgMCwgMF0gfSB9KSksIGxhYmVsOiB7IHNob3c6IHRydWUsIHBvc2l0aW9uOiAndG9wJywgZm9ybWF0dGVyOiBwYXJhbXMgPT4gWycrNDIuNjAnLCAnKzguMzAnLCAn4oiSMTIuNzAnLCAn4oiSNC4wNCcsICcrMzQuMTYnXVtwYXJhbXMuZGF0YUluZGV4XSwgY29sb3I6ICcjNWY3MjdhJywgZm9udFNpemU6IDEwIH0gfV0sCiAgfQoKICBjb25zdCB0b2dnbGVDaXR5ID0gY2l0eSA9PiB7CiAgICBpZiAoY2l0aWVzLmluY2x1ZGVzKGNpdHkpICYmIGNpdGllcy5sZW5ndGggPT09IDEpIHJldHVybgogICAgc2V0Q2l0aWVzKHByZXZpb3VzID0+IHByZXZpb3VzLmluY2x1ZGVzKGNpdHkpID8gcHJldmlvdXMuZmlsdGVyKGl0ZW0gPT4gaXRlbSAhPT0gY2l0eSkgOiBbLi4ucHJldmlvdXMsIGNpdHldKQogIH0KICBjb25zdCBjaGFuZ2VTdGFydCA9IHZhbHVlID0+IHsKICAgIGNvbnN0IHllYXIgPSBOdW1iZXIodmFsdWUpCiAgICBzZXRTdGFydCh5ZWFyKQogICAgaWYgKHllYXIgPj0gZW5kKSBzZXRFbmQoeWVhciArIDEpCiAgfQogIGNvbnN0IGV4cG9ydEhpc3RvcnkgPSAoKSA9PiB7CiAgICB0cnkgewogICAgICBjb25zdCByb3dzID0geWVhcnMubWFwKCh5ZWFyLCBpbmRleCkgPT4gKHsg5Zyw5Z+fOiByZWdpb24sIOW5tOS7vTogeWVhciwg56Kz5o6S5pS+6YePX+S4h3Q6IGVtaXNzaW9uc1tpbmRleF0sIOeis+aViOeOh1/kuIfkurrmrKHmr490OiBlZmZpY2llbmN5W2luZGV4XSwgR0RQ5oyH5pWwXzIwMTXnrYnkuo4xMDA6IGdkcFtpbmRleF0sIOWMuuWfn+eUtee9keWboOWtkDogZ3JpZFtpbmRleF0sIOaVsOaNruWPo+W+hDogY29uZmlnLm5vdGUgfSkpCiAgICAgIGNvbnN0IHNoZWV0ID0gWExTWC51dGlscy5qc29uX3RvX3NoZWV0KHJvd3MpCiAgICAgIGNvbnN0IGJvb2sgPSBYTFNYLnV0aWxzLmJvb2tfbmV3KCkKICAgICAgWExTWC51dGlscy5ib29rX2FwcGVuZF9zaGVldChib29rLCBzaGVldCwgJ+WMuuWfn+WOhuWPsumdouadvycpCiAgICAgIG5vdGlmeShg5q2j5Zyo5LiL6L29ICR7cmVnaW9ufV8ke3N0YXJ0fS0ke2VuZH1f5Y6G5Y+y57u85ZCI5YiG5p6QLnhsc3hgKQogICAgICBYTFNYLndyaXRlRmlsZShib29rLCBgJHtyZWdpb259XyR7c3RhcnR9LSR7ZW5kfV/ljoblj7Lnu7zlkIjliIbmnpAueGxzeGApCiAgICB9IGNhdGNoIHsKICAgICAgbm90aWZ5KCfpnaLmnb/lr7zlh7rlpLHotKXvvIzor7fmo4Dmn6XmtY/op4jlmajkuIvovb3mnYPpmZDlkI7ph43or5XjgIInLCAnaW5mbycpCiAgICB9CiAgfQoKICByZXR1cm4gKAogICAgPD4KICAgICAgPFBhZ2VIZWFkZXIgZXllYnJvdz0iMDkgwrcgUkVHSU9OQUwgSElTVE9SSUNBTCBJTlRFTExJR0VOQ0UiIHRpdGxlPSLljLrln58gwrcg56uZ54K5IMK3IOW5tOS7veWOhuWPsue7vOWQiOWIhuaekCIgZGVzY3JpcHRpb249IuS7peS4iee7tOmdouadv+aVsOaNruWbnuetlOaOkuaUvuaYr+WQpuS4i+mZjeOAgee7j+a1juaYr+WQpuWinumVv++8jOS7peWPiuS6jOiAheaYr+WQpuWunueOsOiEsemSqeOAgiIgYmFkZ2U9IuWfjuW4giAvIOe6v+e9kee6pyDCtyDni6znq4vlj6PlvoQiIGFjdGlvbnM9ezw+PGJ1dHRvbiBjbGFzc05hbWU9ImJ1dHRvbiBzZWNvbmRhcnkiIG9uQ2xpY2s9e2V4cG9ydEhpc3Rvcnl9PjxGaWxlU3ByZWFkc2hlZXQgc2l6ZT17MTZ9IC8+5a+85Ye66Z2i5p2/PC9idXR0b24+PGJ1dHRvbiBjbGFzc05hbWU9ImJ1dHRvbiBwcmltYXJ5IiBvbkNsaWNrPXsoKSA9PiBub3RpZnkoJ+WOhuWPsue7vOWQiOWIhuaekOeugOaKpeW3sueUn+aIkO+8jOWPr+WcqOa1j+iniOWZqOaJk+WNsOS4reWPpuWtmOS4uiBQREbjgIInKX0+PERvd25sb2FkIHNpemU9ezE2fSAvPueUn+aIkOWIhuaekOeugOaKpTwvYnV0dG9uPjwvPn0gLz4KICAgICAgPGRpdiBjbGFzc05hbWU9Imhpc3RvcnktZmlsdGVyLWJhciI+CiAgICAgICAgPFNlbGVjdEZpZWxkIGxhYmVsPSLlnLDln58gUiIgdmFsdWU9e3JlZ2lvbn0gb25DaGFuZ2U9e3NldFJlZ2lvbn0gb3B0aW9ucz17T2JqZWN0LmtleXMocmVnaW9uQ29uZmlnKX0gLz4KICAgICAgICA8U2VsZWN0RmllbGQgbGFiZWw9Iui1t+Wni+W5tOS7vSBU4oKAIiB2YWx1ZT17c3RhcnR9IG9uQ2hhbmdlPXtjaGFuZ2VTdGFydH0gb3B0aW9ucz17aGlzdG9yeURhdGEueWVhcnMuc2xpY2UoMCwgLTEpfSAvPgogICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iZmlsdGVyLWFycm93Ij48QXJyb3dSaWdodCBzaXplPXsxNn0gLz48L3NwYW4+CiAgICAgICAgPFNlbGVjdEZpZWxkIGxhYmVsPSLnu5PmnZ/lubTku70gVOKCgSIgdmFsdWU9e2VuZH0gb25DaGFuZ2U9e3ZhbHVlID0+IHNldEVuZChOdW1iZXIodmFsdWUpKX0gb3B0aW9ucz17aGlzdG9yeURhdGEueWVhcnMuZmlsdGVyKHllYXIgPT4geWVhciA+IHN0YXJ0KX0gLz4KICAgICAgICA8U2VsZWN0RmllbGQgbGFiZWw9IuaMh+agh+WPo+W+hCBNIiB2YWx1ZT17bWV0cmljfSBvbkNoYW5nZT17c2V0TWV0cmljfSBvcHRpb25zPXtbJ+aOkuaUvuaAu+mHjyArIOeis+aViOeOhycsICfnorPlvLrluqYnLCAn55S1572R5Zug5a2Q5a+554WnJ119IGNsYXNzTmFtZT0ibWV0cmljLWZpbHRlciIgLz4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmlsdGVyLXN1bW1hcnkiPjxHbG9iZTIgc2l6ZT17MTd9IC8+PGRpdj48c21hbGw+5b2T5YmN5YiG5p6Q5qC35pysPC9zbWFsbD48c3Ryb25nPntyZWdpb259IMK3IHtlbmQgLSBzdGFydCArIDF9IOW5tCDCtyB7Y29uZmlnLm5vdGV9PC9zdHJvbmc+PC9kaXY+PC9kaXY+CiAgICAgIDwvZGl2PgoKICAgICAgPGRpdiBjbGFzc05hbWU9Imhpc3RvcnktY29uY2x1c2lvbi1ncmlkIj4KICAgICAgICA8YXJ0aWNsZSBjbGFzc05hbWU9Imhpc3RvcnktY29uY2x1c2lvbiI+PHNwYW4gY2xhc3NOYW1lPSJjb25jbHVzaW9uLWljb24gcmVkIj48VHJlbmRpbmdVcCBzaXplPXsyMn0gLz48L3NwYW4+PGRpdj48c21hbGw+5o6S5pS+6ZmN5rKh6ZmN77yfPC9zbWFsbD48c3Ryb25nPuaOkuaUvuaMgee7reS4iuWNhzwvc3Ryb25nPjxwPntzdGFydH3ihpJ7ZW5kfSDntK/orqHlop7plb8gPGI+e2Zvcm1hdE51bWJlcihlbWlzc2lvbkNoYW5nZSwgMSl9JTwvYj7vvIzlubTlnYflj5jljJYge2Zvcm1hdE51bWJlcihlbWlzc2lvbkNhZ3IpfSXjgII8L3A+PC9kaXY+PFN0YXR1c1BpbGwgdG9uZT0icmVkIj7mnKrovr7ls7A8L1N0YXR1c1BpbGw+PC9hcnRpY2xlPgogICAgICAgIDxhcnRpY2xlIGNsYXNzTmFtZT0iaGlzdG9yeS1jb25jbHVzaW9uIj48c3BhbiBjbGFzc05hbWU9ImNvbmNsdXNpb24taWNvbiBibHVlIj48VHJlbmRpbmdVcCBzaXplPXsyMn0gLz48L3NwYW4+PGRpdj48c21hbGw+57uP5rWO5Y2H5rKh5Y2H77yfPC9zbWFsbD48c3Ryb25nPkdEUCDmjIfmlbDmjIHnu63lop7plb88L3N0cm9uZz48cD7ljLrpl7TlubTlnYflop7plb8gPGI+e2Zvcm1hdE51bWJlcihnZHBDYWdyKX0lPC9iPu+8jOi/kOi+k+S4jue7j+a1juinhOaooeS/neaMgeaJqeW8oOOAgjwvcD48L2Rpdj48U3RhdHVzUGlsbCB0b25lPSJibHVlIj7lop7plb88L1N0YXR1c1BpbGw+PC9hcnRpY2xlPgogICAgICAgIDxhcnRpY2xlIGNsYXNzTmFtZT0iaGlzdG9yeS1jb25jbHVzaW9uIj48c3BhbiBjbGFzc05hbWU9ImNvbmNsdXNpb24taWNvbiBhbWJlciI+PE5ldHdvcmsgc2l6ZT17MjJ9IC8+PC9zcGFuPjxkaXY+PHNtYWxsPuS6jOiAheaYr+WQpuiEsemSqe+8nzwvc21hbGw+PHN0cm9uZz57dGFwaW9UeXBlfTwvc3Ryb25nPjxwPlRhcGlvIOW8ueaApyBlID0gPGI+e2Zvcm1hdE51bWJlcihlbGFzdGljaXR5KX08L2I+77yM5o6S5pS+5aKe6YCf5b+r5LqO57uP5rWO5aKe6YCf44CCPC9wPjwvZGl2PjxTdGF0dXNQaWxsIHRvbmU9ImFtYmVyIj7pnIDlubLpooQ8L1N0YXR1c1BpbGw+PC9hcnRpY2xlPgogICAgICA8L2Rpdj4KCiAgICAgIDxQYW5lbCB0aXRsZT0i5o6S5pS+5oC76YeP5LiO56Kz5pWI546H6YCQ5bm06LaL5Yq/IiBzdWJ0aXRsZT17YCR7cmVnaW9ufSDCtyAke3N0YXJ0feKAlCR7ZW5kfSDCtyDmgqzlgZzmn6XnnIvpgJDlubTmlbDlgLzkuI7mjIfmoIflj5jljJZgfSBhY3Rpb249ezxTdGF0dXNQaWxsIHRvbmU9e2VtaXNzaW9uQ2FnciA8IDAgPyAnZ3JlZW4nIDogJ3JlZCd9PntlbWlzc2lvbkNhZ3IgPCAwID8gPEFycm93RG93blJpZ2h0IHNpemU9ezEzfSAvPiA6IDxBcnJvd1VwUmlnaHQgc2l6ZT17MTN9IC8+fXtmb3JtYXROdW1iZXIoTWF0aC5hYnMoZW1pc3Npb25DYWdyKSl9JSAvIOW5tDwvU3RhdHVzUGlsbD59PgogICAgICAgIDxDaGFydCBvcHRpb249e3RyZW5kT3B0aW9ufSBoZWlnaHQ9ezMzNX0gLz4KICAgICAgPC9QYW5lbD4KCiAgICAgIDxkaXYgY2xhc3NOYW1lPSJjb250ZW50LWdyaWQgaGlzdG9yeS10d28tY2hhcnRzIj4KICAgICAgICA8UGFuZWwgdGl0bGU9IuaOkuaUvuKAlOe7j+a1juiApuWQiOabsue6v++8iEVLQ++8iSIgc3VidGl0bGU9e2DkuozmrKHmi5/lkIjvvJrOsuKCgiA9ICR7YmV0YTIudG9GaXhlZCg1KX0gwrcgJHtiZXRhMiA8IDAgPyAn5a2Y5Zyo5YCSIFUg5Z6L6L+56LGhJyA6ICfku43lpITkuo7mjpLmlL7pmo/nu4/mtY7kuIrljYfpmLbmrrUnfWB9IGFjdGlvbj17PFN0YXR1c1BpbGwgdG9uZT17YmV0YTIgPCAwID8gJ2dyZWVuJyA6ICdhbWJlcid9PntiZXRhMiA8IDAgPyAn5YCSIFUg5Z6LJyA6ICfmraPlkJHmianlvKAnfTwvU3RhdHVzUGlsbD59PgogICAgICAgICAgPENoYXJ0IG9wdGlvbj17ZWtjT3B0aW9ufSBoZWlnaHQ9ezMzMH0gLz4KICAgICAgICA8L1BhbmVsPgogICAgICAgIDxQYW5lbCB0aXRsZT0i57uP5rWO4oCU56Kz5o6S6ISx6ZKp6K+K5patIiBzdWJ0aXRsZT0i5qiq6L20IEdEUCDlop7pgJ8gwrcg57q16L2056Kz5o6S5aKe6YCfIMK3IOavj+eCueS4uuebuOmCu+W5tOS7veWMuumXtCIgYWN0aW9uPXs8U3RhdHVzUGlsbCB0b25lPSJhbWJlciI+e3RhcGlvVHlwZX08L1N0YXR1c1BpbGw+fT4KICAgICAgICAgIDxDaGFydCBvcHRpb249e3RhcGlvT3B0aW9ufSBoZWlnaHQ9ezMzMH0gLz4KICAgICAgICA8L1BhbmVsPgogICAgICA8L2Rpdj4KCiAgICAgIDxkaXYgY2xhc3NOYW1lPSJjb250ZW50LWdyaWQgaGlzdG9yeS10d28tY2hhcnRzIj4KICAgICAgICA8UGFuZWwgdGl0bGU9Iue7k+aehOS4juS7vemineWNoOavlCIgc3VidGl0bGU9e3N0cnVjdHVyZSA9PT0gJ+WMuuWfn+eUtee9keWboOWtkCcgPyAnMjAyMyDlubTljLrln5/nlLXnvZHmjpLmlL7lm6DlrZDnm7jlr7nku73pop0nIDogc3RydWN0dXJlID09PSAn6L+Q6JCl6IO96ICX57uT5p6EJyA/ICfnibXlvJUgLyDliqjlipsgLyDnhafmmI7og73ogJfnu5PmnoTlj4LogIMnIDogJ+WMuuWfn+aOkuaUvuS7veminea8lOekuid9IGFjdGlvbj17PFNlZ21lbnRlZCBzbWFsbCB2YWx1ZT17c3RydWN0dXJlfSBvbkNoYW5nZT17c2V0U3RydWN0dXJlfSBvcHRpb25zPXtbJ+WMuuWfn+eUtee9keWboOWtkCcsICfov5DokKXog73ogJfnu5PmnoQnLCAn5Zyw5Z+f5o6S5pS+5Lu96aKdJ119IC8+fT4KICAgICAgICAgIDxDaGFydCBvcHRpb249e3N0cnVjdHVyZU9wdGlvbn0gaGVpZ2h0PXszMDV9IC8+CiAgICAgICAgPC9QYW5lbD4KICAgICAgICA8UGFuZWwgdGl0bGU9IuWfjuW4guWkmue7tOe7vOWQiOeUu+WDjyIgc3VidGl0bGU9IjYg57u05b2S5LiA5YyW5a+55q+UIMK3IOeCueWHu+agh+etvuWIh+aNouWfjuW4giIgYWN0aW9uPXs8ZGl2IGNsYXNzTmFtZT0iY2l0eS1jaGVja3MiPntPYmplY3Qua2V5cyhjaXR5UHJvZmlsZXMpLm1hcChjaXR5ID0+IDxidXR0b24ga2V5PXtjaXR5fSBjbGFzc05hbWU9e2NpdGllcy5pbmNsdWRlcyhjaXR5KSA/ICdhY3RpdmUnIDogJyd9IG9uQ2xpY2s9eygpID0+IHRvZ2dsZUNpdHkoY2l0eSl9PntjaXR5fTwvYnV0dG9uPil9PC9kaXY+fT4KICAgICAgICAgIDxDaGFydCBvcHRpb249e3JhZGFyT3B0aW9ufSBoZWlnaHQ9ezMwNX0gLz4KICAgICAgICA8L1BhbmVsPgogICAgICA8L2Rpdj4KCiAgICAgIDxkaXYgY2xhc3NOYW1lPSJjb250ZW50LWdyaWQgaGlzdG9yeS10d28tY2hhcnRzIj4KICAgICAgICA8UGFuZWwgdGl0bGU9IuermeeCueaoquWQkeaOkuWQjeS4juWfuuWHhuWvueaghyIgc3VidGl0bGU9Iue6ouiJsuermeeCuemrmOS6jiAwLjE2IOeis+W8uuW6puWfuuWHhiDCtyDnq5nngrnmlbDmja7kuLrnlLvlg4/mvJTnpLoiIGFjdGlvbj17PFNlZ21lbnRlZCBzbWFsbCB2YWx1ZT17cmFua01ldHJpY30gb25DaGFuZ2U9e3NldFJhbmtNZXRyaWN9IG9wdGlvbnM9e1sn56Kz5by65bqmJywgJ+aOkuaUvuaAu+mHjycsICfnorPmlYjnjocnXX0gLz59PgogICAgICAgICAgPENoYXJ0IG9wdGlvbj17cmFua09wdGlvbn0gaGVpZ2h0PXszMTB9IC8+CiAgICAgICAgPC9QYW5lbD4KICAgICAgICA8UGFuZWwgdGl0bGU9Iueis+aOkuaUvuWPmOWKqOW9kuWboO+8iExNREnvvIkiIHN1YnRpdGxlPXtgJHtzdGFydH3ihpIke2VuZH0gwrcg57uP5rWOIC8g57uT5p6EIC8g5by65bqmIC8g6IO95rqQ57uT5p6E5Zub5Zug57Sg5YiG6KejYH0gYWN0aW9uPXs8U3RhdHVzUGlsbCB0b25lPSJibHVlIj7ml6Dmrovlt67liIbop6M8L1N0YXR1c1BpbGw+fT4KICAgICAgICAgIDxDaGFydCBvcHRpb249e2xtZGlPcHRpb259IGhlaWdodD17MzEwfSAvPgogICAgICAgIDwvUGFuZWw+CiAgICAgIDwvZGl2PgoKICAgICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJoaXN0b3J5LWZpbmFsLWNvbmNsdXNpb24iPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmaW5hbC1jb25jbHVzaW9uLWxhYmVsIj48c3Bhbj48TGVhZiBzaXplPXsyMn0gLz48L3NwYW4+PHNtYWxsPuiHquWKqOeUn+aIkOe7k+iuuuWNoTwvc21hbGw+PC9kaXY+CiAgICAgICAgPGRpdj48aDI+e3N0YXJ0feKGkntlbmR977ya5o6S5pS+5LiK5Y2H44CB57uP5rWO5aKe6ZW/77yM5aSE5LqO4oCce3RhcGlvVHlwZX3igJ3pmLbmrrU8L2gyPjxwPntyZWdpb2595qC35pys5pyf56Kz5o6S5pS+57Sv6K6h5Y+Y5YyWIHtmb3JtYXROdW1iZXIoZW1pc3Npb25DaGFuZ2UsIDEpfSXvvIznorPmlYjnjoflj5jljJYge2Zvcm1hdE51bWJlcihlZmZpY2llbmN5Q2hhbmdlLCAxKX0l77ybR0RQIOaMh+aVsOW5tOWdh+WinumVvyB7Zm9ybWF0TnVtYmVyKGdkcENhZ3IpfSXjgILlu7rorq7kvJjlhYjmjqjov5vog73mupDnu5PmnoTkvJjljJbjgIHovabnq5npgJrpo47nqbrosIPoioLog73kuI7msJTlgJnpgILlupTmioDmnK/vvIzlubblu7rnq4vliIblubTluqbljLrln5/nlLXnvZHlm6DlrZDliqjmgIHljLnphY3mnLrliLbjgII8L3A+PC9kaXY+CiAgICAgICAgPGJ1dHRvbiBjbGFzc05hbWU9ImJ1dHRvbiBvbi1kYXJrIiBvbkNsaWNrPXtleHBvcnRIaXN0b3J5fT7lr7zlh7rnu5PorrrkuI7mlbDmja48RG93bmxvYWQgc2l6ZT17MTZ9IC8+PC9idXR0b24+CiAgICAgIDwvc2VjdGlvbj4KICAgICAgPE5vdGljZSB0aXRsZT0i5pWw5o2u5LiO57uT6K666L6555WMIj7ph43luobnorPmjpLmlL7kuI7norPmlYjnjofph4fnlKjmlrnmoYjmiYDliJfmlofnjK7luo/liJfvvIzljLrln5/nlLXnvZHlm6DlrZDph4fnlKjmlrnmoYjliJfnpLrlgLzvvJtHRFAg5oyH5pWw44CB5YW25LuW5Z+O5biC5pig5bCE44CB56uZ54K55o6S5ZCN44CB5Z+O5biC6Zu36L6+5Y+KIExNREkg5pWw5YC85Li65Lqk5LqS5ryU56S677yM5q2j5byP57uT6K666aG75o6l5YWl57uf6K6h5bm06Ym05LiO6L+Q6JCl6Z2i5p2/5bqT5aSN5qC444CCPC9Ob3RpY2U+CiAgICAgIDxTb3VyY2VOb3RlPuS+r+mbqOWQq+etieOAiuS4reWbvemTgei3r+OAizIwMjXjgIHnlJ/mgIHnjq/looPpg6jlhazlkYrvvIjmjInorr7orqHmlrnmoYjovazlvZXvvInjgILmnKzpobXnu5PmnpzkuI3lj6/kuI7lt6XnqIvnuqcgTENBIOe7k+aenOebtOaOpeebuOWKoOOAgjwvU291cmNlTm90ZT4KICAgIDwvPgogICkKfQo=
+import { useState } from 'react'
+import { ArrowDownRight, ArrowRight, ArrowUpRight, Download, FileSpreadsheet, Globe2, Leaf, Network, TrendingUp } from 'lucide-react'
+import * as XLSX from 'xlsx'
+import Chart from '../components/Chart'
+import { Notice, PageHeader, Panel, Segmented, SelectField, SourceNote, StatusPill } from '../components/UI'
+import { COLORS, formatNumber, historyData, regionalFactors, stationRanking } from '../data'
+
+function quadraticRegression(xs, ys) {
+  const n = xs.length
+  if (n < 3) {
+    const slope = (ys.at(-1) - ys[0]) / ((xs.at(-1) - xs[0]) || 1)
+    return [ys[0] - slope * xs[0], slope, 0]
+  }
+  const sum = power => xs.reduce((total, value) => total + Math.pow(value, power), 0)
+  const [sx, sx2, sx3, sx4] = [sum(1), sum(2), sum(3), sum(4)]
+  const sy = ys.reduce((a, b) => a + b, 0)
+  const sxy = xs.reduce((total, value, index) => total + value * ys[index], 0)
+  const sx2y = xs.reduce((total, value, index) => total + value * value * ys[index], 0)
+  const matrix = [[n, sx, sx2, sy], [sx, sx2, sx3, sxy], [sx2, sx3, sx4, sx2y]]
+  for (let i = 0; i < 3; i++) {
+    const pivot = matrix[i][i]
+    for (let j = i; j < 4; j++) matrix[i][j] /= pivot
+    for (let k = 0; k < 3; k++) {
+      if (k === i) continue
+      const factor = matrix[k][i]
+      for (let j = i; j < 4; j++) matrix[k][j] -= factor * matrix[i][j]
+    }
+  }
+  return matrix.map(row => row[3])
+}
+
+const cityProfiles = {
+  重庆: [82, 76, 48, 80, 58, 86],
+  成都: [68, 62, 65, 52, 44, 63],
+  上海: [91, 54, 78, 38, 52, 35],
+  北京: [86, 48, 82, 34, 61, 28],
+}
+const regionConfig = {
+  重庆市: { scale: 1, efficiency: 1, note: '方案所列文献序列' },
+  成都市: { scale: 0.78, efficiency: 1.16, note: '交互映射演示' },
+  上海市: { scale: 2.3, efficiency: 1.28, note: '交互映射演示' },
+}
+
+export default function History({ notify }) {
+  const [region, setRegion] = useState('重庆市')
+  const [start, setStart] = useState(2015)
+  const [end, setEnd] = useState(2023)
+  const [metric, setMetric] = useState('排放总量 + 碳效率')
+  const [structure, setStructure] = useState('区域电网因子')
+  const [cities, setCities] = useState(['重庆', '成都', '上海'])
+  const [rankMetric, setRankMetric] = useState('碳强度')
+  const startIndex = historyData.years.indexOf(start)
+  const endIndex = historyData.years.indexOf(end)
+  const years = historyData.years.slice(startIndex, endIndex + 1)
+  const config = regionConfig[region]
+  const emissions = historyData.emissions.slice(startIndex, endIndex + 1).map(value => value * config.scale)
+  const efficiency = historyData.efficiency.slice(startIndex, endIndex + 1).map(value => value * config.efficiency)
+  const gdp = historyData.gdpIndex.slice(startIndex, endIndex + 1)
+  const grid = historyData.gridFactor.slice(startIndex, endIndex + 1)
+  const intervals = Math.max(1, endIndex - startIndex)
+  const emissionCagr = (Math.pow(emissions.at(-1) / emissions[0], 1 / intervals) - 1) * 100
+  const gdpCagr = (Math.pow(gdp.at(-1) / gdp[0], 1 / intervals) - 1) * 100
+  const elasticity = emissionCagr / gdpCagr
+  const emissionChange = (emissions.at(-1) / emissions[0] - 1) * 100
+  const efficiencyChange = (efficiency.at(-1) / efficiency[0] - 1) * 100
+  const tapioType = gdpCagr > 0 && emissionCagr < 0 ? '强脱钩' : elasticity < 0.8 ? '弱脱钩' : elasticity <= 1.2 ? '增长连接' : '扩张性负脱钩'
+
+  const trendSeries = metric === '排放总量 + 碳效率' ? [
+    { name: '碳排放量', type: 'line', smooth: true, data: emissions, symbolSize: 7, lineStyle: { width: 3 }, areaStyle: { color: 'rgba(76,136,165,.08)' } },
+    { name: '碳效率', type: 'line', yAxisIndex: 1, smooth: true, data: efficiency, symbolSize: 7, lineStyle: { width: 3 } },
+  ] : metric === '碳强度' ? [
+    { name: '碳强度（排放 / GDP 指数）', type: 'line', smooth: true, data: emissions.map((value, index) => value / gdp[index] * 100), symbolSize: 7, lineStyle: { width: 3 }, areaStyle: { color: 'rgba(21,154,131,.08)' } },
+  ] : [
+    { name: '碳排放量', type: 'line', smooth: true, data: emissions, symbolSize: 7, lineStyle: { width: 3 } },
+    { name: '区域电网因子', type: 'line', yAxisIndex: 1, smooth: true, data: grid, symbolSize: 7, lineStyle: { width: 3, type: 'dashed' } },
+  ]
+  const trendOption = {
+    color: metric === '排放总量 + 碳效率' ? [COLORS.blue, COLORS.green] : [COLORS.green, COLORS.amber],
+    tooltip: { trigger: 'axis' },
+    legend: { right: 0, top: 0, textStyle: { color: '#6f7f86', fontSize: 11 } },
+    grid: { left: 56, right: 58, top: 44, bottom: 32 },
+    xAxis: { type: 'category', data: years, boundaryGap: false, axisTick: { show: false }, axisLine: { lineStyle: { color: '#dce5e6' } }, axisLabel: { color: '#7b8a90' } },
+    yAxis: [{ type: 'value', name: metric === '碳强度' ? '指数化碳强度' : '碳排放量 / 万t', axisLabel: { color: '#819096' }, splitLine: { lineStyle: { color: '#edf1f2', type: 'dashed' } } }, { type: 'value', name: metric === '电网因子对照' ? 'kgCO₂/kWh' : '万人次/t', show: metric !== '碳强度', min: 0, axisLabel: { color: '#819096' }, splitLine: { show: false } }],
+    series: trendSeries,
+  }
+
+  const [beta0, beta1, beta2] = quadraticRegression(gdp, emissions)
+  const minGdp = Math.min(...gdp)
+  const maxGdp = Math.max(...gdp)
+  const fitPoints = Array.from({ length: 40 }, (_, index) => {
+    const x = minGdp + (maxGdp - minGdp) * index / 39
+    return [x, beta0 + beta1 * x + beta2 * x * x]
+  })
+  const ekcOption = {
+    color: [COLORS.blue, COLORS.green],
+    tooltip: { trigger: 'item', formatter: params => params.seriesType === 'scatter' ? `${params.data[2]} 年<br/>GDP 指数：${formatNumber(params.data[0], 1)}<br/>碳排放：${formatNumber(params.data[1])} 万t` : `拟合值：${formatNumber(params.data[1])} 万t` },
+    legend: { right: 0, top: 0, textStyle: { fontSize: 11, color: '#6f7f86' } },
+    grid: { left: 55, right: 22, top: 43, bottom: 44 },
+    xAxis: { type: 'value', name: 'GDP 指数（2015=100）', min: minGdp - 4, max: maxGdp + 4, axisLabel: { color: '#819096' }, splitLine: { lineStyle: { color: '#edf1f2', type: 'dashed' } } },
+    yAxis: { type: 'value', name: '碳排放 / 万t', axisLabel: { color: '#819096' }, splitLine: { lineStyle: { color: '#edf1f2', type: 'dashed' } } },
+    series: [{ name: '年度观测值', type: 'scatter', symbolSize: 10, data: gdp.map((value, index) => [value, emissions[index], years[index]]) }, { name: '二次多项式拟合', type: 'line', smooth: true, showSymbol: false, data: fitPoints, lineStyle: { width: 3 } }],
+  }
+
+  const tapioPoints = years.slice(1).map((year, index) => {
+    const actualIndex = index + 1
+    const gdpGrowth = (gdp[actualIndex] / gdp[actualIndex - 1] - 1) * 100
+    const carbonGrowth = (emissions[actualIndex] / emissions[actualIndex - 1] - 1) * 100
+    const e = carbonGrowth / gdpGrowth
+    const color = carbonGrowth < 0 && gdpGrowth > 0 ? COLORS.green : e < 0.8 ? COLORS.greenLight : e <= 1.2 ? COLORS.amber : COLORS.red
+    return { value: [gdpGrowth, carbonGrowth, year, e], itemStyle: { color } }
+  })
+  const tapioOption = {
+    tooltip: { trigger: 'item', formatter: params => `${params.value[2]} 年<br/>GDP 增速：${formatNumber(params.value[0])}%<br/>碳排增速：${formatNumber(params.value[1])}%<br/>Tapio 弹性：${formatNumber(params.value[3])}` },
+    grid: { left: 55, right: 24, top: 25, bottom: 46 },
+    xAxis: { type: 'value', name: 'GDP 增速 gGDP / %', axisLabel: { color: '#819096' }, splitLine: { lineStyle: { color: '#edf1f2', type: 'dashed' } } },
+    yAxis: { type: 'value', name: '碳排增速 gC / %', axisLabel: { color: '#819096' }, splitLine: { lineStyle: { color: '#edf1f2', type: 'dashed' } } },
+    series: [{ type: 'scatter', symbolSize: 14, data: tapioPoints, label: { show: true, position: 'top', formatter: params => params.value[2], fontSize: 9, color: '#6c7c83' }, markLine: { silent: true, symbol: 'none', lineStyle: { color: '#9eacb1', type: 'solid' }, label: { show: false }, data: [{ xAxis: 0 }, { yAxis: 0 }] }, markArea: { silent: true, itemStyle: { color: 'rgba(21,154,131,.035)' }, data: [[{ xAxis: 0, yAxis: -20 }, { xAxis: 20, yAxis: 0 }]] } }],
+  }
+
+  const structureData = structure === '区域电网因子' ? regionalFactors : structure === '运营能耗结构' ? [{ name: '牵引能耗', value: 40 }, { name: '动力设备', value: 53 }, { name: '照明系统', value: 7 }] : regionalFactors.map((item, index) => ({ name: item.name, value: [22, 8, 24, 13, 10, 12, 11][index] }))
+  const structureOption = {
+    color: [COLORS.navy, COLORS.blue, COLORS.green, COLORS.greenLight, COLORS.amber, '#8c9eb7', '#a4b2b7'],
+    tooltip: { trigger: 'item', formatter: params => `${params.name}<br/>${params.value}${structure === '区域电网因子' ? ' kgCO₂/kWh' : '%'} · ${params.percent}%` },
+    legend: { orient: 'vertical', right: 0, top: 'center', icon: 'circle', itemWidth: 8, itemHeight: 8, textStyle: { color: '#64767e', fontSize: 10 } },
+    series: [{ type: 'pie', radius: ['48%', '72%'], center: ['35%', '50%'], itemStyle: { borderColor: '#fff', borderWidth: 3, borderRadius: 3 }, label: { show: false }, data: structureData }],
+  }
+
+  const radarOption = {
+    color: [COLORS.green, COLORS.blue, COLORS.amber, '#8c9eb7'],
+    tooltip: { trigger: 'item' },
+    legend: { bottom: 0, left: 'center', icon: 'circle', itemWidth: 8, itemHeight: 8, textStyle: { color: '#64767e', fontSize: 10 } },
+    radar: { center: ['50%', '46%'], radius: '65%', splitNumber: 4, indicator: ['排放总量', '碳强度', '碳效率', '脱钩表现', '电网因子', '气候负担'].map(name => ({ name, max: 100 })), axisName: { color: '#5f727a', fontSize: 10 }, splitArea: { areaStyle: { color: ['#fbfcfc', '#f4f7f7'] } }, axisLine: { lineStyle: { color: '#dce5e6' } }, splitLine: { lineStyle: { color: '#dce5e6' } } },
+    series: [{ type: 'radar', symbolSize: 5, data: cities.map(city => ({ name: city, value: cityProfiles[city], areaStyle: { opacity: 0.08 }, lineStyle: { width: 2 } })) }],
+  }
+
+  const rankData = stationRanking.map((item, index) => ({ name: item.name, value: rankMetric === '碳强度' ? item.value : rankMetric === '排放总量' ? [1.82, 2.15, 2.68, 3.14, 3.86, 4.22][index] : [2.82, 2.64, 2.48, 2.21, 1.96, 1.74][index] })).sort((a, b) => rankMetric === '碳效率' ? b.value - a.value : a.value - b.value)
+  const rankUnit = rankMetric === '碳强度' ? 'tCO₂e/(万人·km)' : rankMetric === '排放总量' ? '万tCO₂e' : '万人次/t'
+  const rankOption = {
+    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: params => `${params[0].name}<br/>${params[0].value} ${rankUnit}` },
+    grid: { left: 78, right: 45, top: 15, bottom: 38 },
+    xAxis: { type: 'value', name: rankUnit, axisLabel: { color: '#819096' }, splitLine: { lineStyle: { color: '#edf1f2', type: 'dashed' } } },
+    yAxis: { type: 'category', data: rankData.map(item => item.name), axisTick: { show: false }, axisLine: { show: false }, axisLabel: { color: '#4b5f67' } },
+    series: [{ type: 'bar', barWidth: 15, data: rankData.map(item => ({ value: item.value, itemStyle: { color: rankMetric === '碳强度' && item.value > 0.16 ? COLORS.red : COLORS.green, borderRadius: [0, 3, 3, 0] } })), label: { show: true, position: 'right', color: '#5f727a', fontSize: 10 }, markLine: rankMetric === '碳强度' ? { silent: true, symbol: 'none', data: [{ xAxis: 0.16, name: '基准' }], lineStyle: { color: COLORS.amber, type: 'dashed' }, label: { formatter: '基准 0.16', color: '#9b7739', fontSize: 10 } } : undefined }],
+  }
+
+  const lmdiOption = {
+    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: params => { const index = params[0].dataIndex; return `${params[0].name}<br/>贡献：${[42.6, 8.3, -12.7, -4.04, 34.16][index]} 万tCO₂e` } },
+    grid: { left: 48, right: 18, top: 20, bottom: 35 },
+    xAxis: { type: 'category', data: ['经济规模', '运输结构', '能源强度', '能源结构', '累计变化'], axisTick: { show: false }, axisLabel: { color: '#66777e', fontSize: 10 } },
+    yAxis: { type: 'value', name: 'ΔC / 万t', axisLabel: { color: '#819096' }, splitLine: { lineStyle: { color: '#edf1f2', type: 'dashed' } } },
+    series: [{ type: 'bar', stack: 'lmdi', itemStyle: { color: 'transparent' }, data: [0, 42.6, 38.2, 34.16, 0], silent: true }, { type: 'bar', stack: 'lmdi', barMaxWidth: 40, data: [42.6, 8.3, 12.7, 4.04, 34.16].map((value, index) => ({ value, itemStyle: { color: index === 4 ? COLORS.navy : index > 1 ? COLORS.green : COLORS.blue, borderRadius: [3, 3, 0, 0] } })), label: { show: true, position: 'top', formatter: params => ['+42.60', '+8.30', '−12.70', '−4.04', '+34.16'][params.dataIndex], color: '#5f727a', fontSize: 10 } }],
+  }
+
+  const toggleCity = city => {
+    if (cities.includes(city) && cities.length === 1) return
+    setCities(previous => previous.includes(city) ? previous.filter(item => item !== city) : [...previous, city])
+  }
+  const changeStart = value => {
+    const year = Number(value)
+    setStart(year)
+    if (year >= end) setEnd(year + 1)
+  }
+  const exportHistory = () => {
+    try {
+      const rows = years.map((year, index) => ({ 地域: region, 年份: year, 碳排放量_万t: emissions[index], 碳效率_万人次每t: efficiency[index], GDP指数_2015等于100: gdp[index], 区域电网因子: grid[index], 数据口径: config.note }))
+      const sheet = XLSX.utils.json_to_sheet(rows)
+      const book = XLSX.utils.book_new()
+      XLSX.utils.book_append_sheet(book, sheet, '区域历史面板')
+      notify(`正在下载 ${region}_${start}-${end}_历史综合分析.xlsx`)
+      XLSX.writeFile(book, `${region}_${start}-${end}_历史综合分析.xlsx`)
+    } catch {
+      notify('面板导出失败，请检查浏览器下载权限后重试。', 'info')
+    }
+  }
+
+  return (
+    <>
+      <PageHeader eyebrow="09 · REGIONAL HISTORICAL INTELLIGENCE" title="区域 · 站点 · 年份历史综合分析" description="以三维面板数据回答排放是否下降、经济是否增长，以及二者是否实现脱钩。" badge="城市 / 线网级 · 独立口径" actions={<><button className="button secondary" onClick={exportHistory}><FileSpreadsheet size={16} />导出面板</button><button className="button primary" onClick={() => notify('历史综合分析简报已生成，可在浏览器打印中另存为 PDF。')}><Download size={16} />生成分析简报</button></>} />
+      <div className="history-filter-bar">
+        <SelectField label="地域 R" value={region} onChange={setRegion} options={Object.keys(regionConfig)} />
+        <SelectField label="起始年份 T₀" value={start} onChange={changeStart} options={historyData.years.slice(0, -1)} />
+        <span className="filter-arrow"><ArrowRight size={16} /></span>
+        <SelectField label="结束年份 T₁" value={end} onChange={value => setEnd(Number(value))} options={historyData.years.filter(year => year > start)} />
+        <SelectField label="指标口径 M" value={metric} onChange={setMetric} options={['排放总量 + 碳效率', '碳强度', '电网因子对照']} className="metric-filter" />
+        <div className="filter-summary"><Globe2 size={17} /><div><small>当前分析样本</small><strong>{region} · {end - start + 1} 年 · {config.note}</strong></div></div>
+      </div>
+
+      <div className="history-conclusion-grid">
+        <article className="history-conclusion"><span className="conclusion-icon red"><TrendingUp size={22} /></span><div><small>排放降没降？</small><strong>排放持续上升</strong><p>{start}→{end} 累计增长 <b>{formatNumber(emissionChange, 1)}%</b>，年均变化 {formatNumber(emissionCagr)}%。</p></div><StatusPill tone="red">未达峰</StatusPill></article>
+        <article className="history-conclusion"><span className="conclusion-icon blue"><TrendingUp size={22} /></span><div><small>经济升没升？</small><strong>GDP 指数持续增长</strong><p>区间年均增长 <b>{formatNumber(gdpCagr)}%</b>，运输与经济规模保持扩张。</p></div><StatusPill tone="blue">增长</StatusPill></article>
+        <article className="history-conclusion"><span className="conclusion-icon amber"><Network size={22} /></span><div><small>二者是否脱钩？</small><strong>{tapioType}</strong><p>Tapio 弹性 e = <b>{formatNumber(elasticity)}</b>，排放增速快于经济增速。</p></div><StatusPill tone="amber">需干预</StatusPill></article>
+      </div>
+
+      <Panel title="排放总量与碳效率逐年趋势" subtitle={`${region} · ${start}—${end} · 悬停查看逐年数值与指标变化`} action={<StatusPill tone={emissionCagr < 0 ? 'green' : 'red'}>{emissionCagr < 0 ? <ArrowDownRight size={13} /> : <ArrowUpRight size={13} />}{formatNumber(Math.abs(emissionCagr))}% / 年</StatusPill>}>
+        <Chart option={trendOption} height={335} />
+      </Panel>
+
+      <div className="content-grid history-two-charts">
+        <Panel title="排放—经济耦合曲线（EKC）" subtitle={`二次拟合：β₂ = ${beta2.toFixed(5)} · ${beta2 < 0 ? '存在倒 U 型迹象' : '仍处于排放随经济上升阶段'}`} action={<StatusPill tone={beta2 < 0 ? 'green' : 'amber'}>{beta2 < 0 ? '倒 U 型' : '正向扩张'}</StatusPill>}>
+          <Chart option={ekcOption} height={330} />
+        </Panel>
+        <Panel title="经济—碳排脱钩诊断" subtitle="横轴 GDP 增速 · 纵轴碳排增速 · 每点为相邻年份区间" action={<StatusPill tone="amber">{tapioType}</StatusPill>}>
+          <Chart option={tapioOption} height={330} />
+        </Panel>
+      </div>
+
+      <div className="content-grid history-two-charts">
+        <Panel title="结构与份额占比" subtitle={structure === '区域电网因子' ? '2023 年区域电网排放因子相对份额' : structure === '运营能耗结构' ? '牵引 / 动力 / 照明能耗结构参考' : '区域排放份额演示'} action={<Segmented small value={structure} onChange={setStructure} options={['区域电网因子', '运营能耗结构', '地域排放份额']} />}>
+          <Chart option={structureOption} height={305} />
+        </Panel>
+        <Panel title="城市多维综合画像" subtitle="6 维归一化对比 · 点击标签切换城市" action={<div className="city-checks">{Object.keys(cityProfiles).map(city => <button key={city} className={cities.includes(city) ? 'active' : ''} onClick={() => toggleCity(city)}>{city}</button>)}</div>}>
+          <Chart option={radarOption} height={305} />
+        </Panel>
+      </div>
+
+      <div className="content-grid history-two-charts">
+        <Panel title="站点横向排名与基准对标" subtitle="红色站点高于 0.16 碳强度基准 · 站点数据为画像演示" action={<Segmented small value={rankMetric} onChange={setRankMetric} options={['碳强度', '排放总量', '碳效率']} />}>
+          <Chart option={rankOption} height={310} />
+        </Panel>
+        <Panel title="碳排放变动归因（LMDI）" subtitle={`${start}→${end} · 经济 / 结构 / 强度 / 能源结构四因素分解`} action={<StatusPill tone="blue">无残差分解</StatusPill>}>
+          <Chart option={lmdiOption} height={310} />
+        </Panel>
+      </div>
+
+      <section className="history-final-conclusion">
+        <div className="final-conclusion-label"><span><Leaf size={22} /></span><small>自动生成结论卡</small></div>
+        <div><h2>{start}→{end}：排放上升、经济增长，处于“{tapioType}”阶段</h2><p>{region}样本期碳排放累计变化 {formatNumber(emissionChange, 1)}%，碳效率变化 {formatNumber(efficiencyChange, 1)}%；GDP 指数年均增长 {formatNumber(gdpCagr)}%。建议优先推进能源结构优化、车站通风空调节能与气候适应技术，并建立分年度区域电网因子动态匹配机制。</p></div>
+        <button className="button on-dark" onClick={exportHistory}>导出结论与数据<Download size={16} /></button>
+      </section>
+      <Notice title="数据与结论边界">重庆碳排放与碳效率采用方案所列文献序列，区域电网因子采用方案列示值；GDP 指数、其他城市映射、站点排名、城市雷达及 LMDI 数值为交互演示，正式结论须接入统计年鉴与运营面板库复核。</Notice>
+      <SourceNote>侯雨含等《中国铁路》2025、生态环境部公告（按设计方案转录）。本页结果不可与工程级 LCA 结果直接相加。</SourceNote>
+    </>
+  )
+}
